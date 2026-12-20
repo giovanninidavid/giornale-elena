@@ -1,0 +1,248 @@
+{
+  "data": "2026-12-20",
+  "numero": 1,
+  "giorno": "Domenica 20 dicembre 2026",
+  "frase": "Numero uno, copia unica, lettrice unica: benvenuta sul divano più informato del Piné.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Domenica 20",
+      "icona": "🌧️",
+      "cielo": "Pioggia moderata al mattino, poi pioviggine fino a sera",
+      "min": 4,
+      "max": 7,
+      "note": "Vento da est con raffiche fino a 37 km/h al mattino. Alba 7:53, tramonto 16:31."
+    },
+    "domani": {
+      "giorno": "Lunedì 21",
+      "icona": "🌥️",
+      "cielo": "Pioggia debole nella notte e al mattino, nuvoloso il pomeriggio",
+      "min": 1,
+      "max": 3,
+      "note": "Più freddo: si scende verso lo zero. Vento debole da nord."
+    },
+    "consiglio": "Giornata da plaid e tè caldo: il divano è ufficialmente il posto più asciutto di Baselga.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Lampedusa",
+          "titolo": "Naufragio di migranti, il bilancio sale a 19 vittime",
+          "testo": "Un barcone si è schiantato contro gli scogli al largo dell'isola. Tra i corpi recuperati ci sono anche due bambini e si cercano ancora tre dispersi. Il ministro dell'Interno è andato sull'isola, dove intanto sono sbarcate altre 133 persone: l'hotspot ne ospita quasi 450.",
+          "fonte": "ANSA / Euronews",
+          "url": "https://it.euronews.com/2026/12/19/tragedia-a-lampedusa-numero-dei-migranti-morti-sale-a-19-ancora-tre-dispersi"
+        },
+        {
+          "occhiello": "Politica",
+          "titolo": "Manovra, oggi pomeriggio arriva nell'Aula della Camera",
+          "testo": "La commissione Bilancio ha dato il via libera e il testo va in Aula oggi alle 16. Tra le novità ci sono \"quota 64\" per la pensione, una exit tax e il silenzio-assenso. Meloni intanto esclude nuovi condoni per gli abusi edilizi.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula.-si-a-quota-64-e-al-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html"
+        },
+        {
+          "occhiello": "Milleproroghe",
+          "titolo": "Scudo penale per i medici e multe stradali ferme",
+          "testo": "Nella bozza del decreto di fine anno resta la protezione penale per medici e sanitari, e si blocca l'aumento delle sanzioni per chi viola il codice della strada.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/18/bozza-decreto-milleproroghe-17-articoli-dal-pnrr-alla-carta-didentita-cartacea_ec910e5e-9088-4294-b6ef-8e41bf6fe642.html"
+        },
+        {
+          "occhiello": "Torino",
+          "titolo": "Tre ragazzi morti in un incidente stradale",
+          "testo": "Avevano tra i 16 e i 19 anni. Lo schianto è avvenuto nella provincia di Torino. Sempre ieri, a Livorno, una coppia di coniugi è morta nell'incendio della propria casa.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/tre-ragazzi-tra-i-16-e-i-19-anni-morti-in-un-incidente-stradale-nel-torinese_2afd3478-26dd-4267-ab8c-38f2b78ee6dc.html"
+        },
+        {
+          "occhiello": "Vaticano",
+          "titolo": "Papa Leone XIV riceve l'ex re di Spagna Juan Carlos",
+          "testo": "Un'udienza privata: è la prima volta che Juan Carlos incontra un pontefice da quando ha abdicato, nel 2014.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/19/leone-xiv-riceve-juan-carlos-i-in-vaticano-primo-incontro-con-un-papa-dal-2014"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "La tempesta Diane flagella l'Europa occidentale",
+          "testo": "In Spagna si attendono onde fino a 12 metri, insieme a raffiche forti e pioggia per tutto il fine settimana. In Francia, intanto, 70 mila agenti sono stati schierati per le proteste contro il caro vita, con circa 73 mila manifestanti in piazza.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Trump minaccia di ritirare le truppe dalla Corea del Sud",
+          "testo": "La questione riguarda commercio e costi della difesa, ma Seul invita alla calma: i colloqui proseguono. Lo stesso Trump ha detto che potrebbe incontrare Kim Jong-un l'anno prossimo, per la prima volta dal 2019.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/19/trump-minaccia-il-ritiro-delle-truppe-usa-dalla-corea-del-sud-su-commercio-e-costi-difesa"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Mauritius e Regno Unito, intesa sul futuro delle isole Chagos",
+          "testo": "I due Paesi hanno concordato una tabella di marcia per restituire l'arcipelago a Mauritius. Sulle isole c'è una base militare usata da Stati Uniti e Regno Unito.",
+          "fonte": "Africanews",
+          "url": "http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Luigi Mangione condannato a 35 anni",
+          "testo": "È la pena per l'omicidio di Brian Thompson, il dirigente della compagnia assicurativa UnitedHealthcare ucciso a New York nel 2024.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/19/usa-luigi-mangione-condannato-a-35-anni-per-luccisione-del-dirigente-assicurativo-brian-th"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Argentina, tolto il braccialetto elettronico a Cristina Kirchner",
+          "testo": "Un tribunale ha ordinato di rimuoverlo all'ex presidente, che dal giugno 2025 è agli arresti domiciliari. Sempre in Argentina, gli Stati Uniti hanno rinnovato una linea di credito da 20 miliardi di dollari.",
+          "fonte": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/18/argentine-court-orders-removal-of-cristina-kirchner-s-electronic-ankle-tag"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Australia, arriva un'ondata di caldo prima di Natale",
+          "testo": "Si prevedono temperature fino a 16 gradi sopra la media: Melbourne potrebbe toccare i 40 °C martedì e Adelaide i 39 °C. Se dicembre finisse oggi, in molte zone del Paese sarebbe il più caldo mai registrato.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Brasile",
+          "titolo": "Nasce un rifugio per i giaguari più grande del Belgio",
+          "testo": "La nuova area protetta unisce due parchi del Pantanal e, insieme a una riserva in Bolivia, forma un corridoio per la fauna di 8,6 milioni di acri.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        },
+        {
+          "occhiello": "Bhutan",
+          "titolo": "Il Paese ha sconfitto la malaria",
+          "testo": "L'Organizzazione mondiale della sanità ha certificato l'eliminazione della malattia. Nel 1994 i casi erano quasi 40 mila.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Acqua pulita",
+          "titolo": "3,8 milioni di vite salvate dal 2000",
+          "testo": "Secondo un rapporto dell'OMS, il merito è dei progressi con acqua potabile, servizi igienici e sapone. Solo nel 2023 sono stati evitati 285 mila morti.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        },
+        {
+          "occhiello": "Generosità",
+          "titolo": "Un miliardo di dollari ai banchi alimentari",
+          "testo": "MacKenzie Scott ha donato la cifra, senza vincoli, alla rete americana Feeding America. È il dono più grande nella storia dell'organizzazione.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "A tavola",
+          "titolo": "Troppo sale e poca frutta: il rischio cresce nel mondo",
+          "testo": "Una nuova analisi indica che l'alimentazione povera è un fattore di rischio per la salute in aumento. Sotto le feste vale la pena di ricordarselo: un mandarino in più e una presa di sale in meno.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/17/too-much-salt-and-too-little-fruit-poor-diets-pose-an-increased-health-risk-worldwide"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Approvata la prima pillola mirata contro il tumore al pancreas",
+          "testo": "Il via libera è arrivato dalla FDA americana. Nello studio su 500 pazienti la sopravvivenza mediana è stata di 13,2 mesi, contro i 6,7 della chemioterapia.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        },
+        {
+          "occhiello": "Curiosità",
+          "titolo": "Gatti e padroni condividono lo stress",
+          "testo": "Uno studio ha trovato un legame tra gli ormoni dello stress dei gatti e quelli dei loro padroni. Morale: un divano tranquillo fa bene a tutti e due.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/13/study-finds-hormonal-link-between-cats-and-owners-and-their-stress-levels"
+        },
+        {
+          "occhiello": "Attenzione",
+          "titolo": "Spagna, allerta per semi tossici nel pepe rosa",
+          "testo": "Le autorità sanitarie spagnole hanno segnalato alcune marche di pepe rosa e di miscele di pepe che contengono semi tossici, e raccomandano di non consumarle.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/19/spain-issues-health-alert-over-toxic-seeds-in-pink-pepper-and-pepper-mixes"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Parigi",
+          "titolo": "Hermès e Atelier Versace entrano nell'alta moda ufficiale",
+          "testo": "Le due maison sfileranno nel calendario ufficiale della Haute Couture di Parigi per la primavera-estate 2027. A gennaio, nella settimana della moda uomo, ci sarà anche il debutto di Grace Wales Bonner da Hermès.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Haute-couture-di-parigi-hermes-e-atelier-versace-nel-calendario-ufficiale,1894495.html"
+        },
+        {
+          "occhiello": "Italia",
+          "titolo": "100 milioni dal Ministero per le imprese della moda",
+          "testo": "Le agevolazioni coprono fino al 75% delle spese ammissibili. Le domande si potranno presentare dal 28 gennaio.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Mimit-stanzia-100-milioni-per-la-moda-al-via-le-richieste-dal-28-gennaio,1894589.html"
+        },
+        {
+          "occhiello": "Tendenze",
+          "titolo": "L'inverno 2026-27 è romantico, con un tocco militare",
+          "testo": "Si portano pizzo, volant e fiocchi, ma anche la giacca napoleonica con alamari e bottoni. Per le feste torna il velluto, il classico che non sbaglia mai.",
+          "fonte": "Mango / DiLei",
+          "url": "https://shop.mango.com/it/it/discover/tendenze/donna/le-tendenze-moda-dellautunno-inverno-come-distinguersi-in-questa-stagione_bltd1dc684b2b6bb934"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Olimpiadi",
+          "titolo": "Il tiro con l'arco raccomandato per Brisbane 2032",
+          "testo": "La disciplina è stata raccomandata per il programma olimpico del 2032. Ed è confermata anche ai Giochi del Commonwealth 2030 ad Amdavad, in India.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202751/archery-recommended-inclusion-brisbane-2032-olympic-programme"
+        },
+        {
+          "occhiello": "Sharjah",
+          "titolo": "Campionati asiatici giovanili, l'India detta il passo",
+          "testo": "Negli Emirati è in corso la seconda edizione della rassegna giovanile asiatica, che finisce il 22 dicembre. Gli indiani partono in testa.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202753/india-sets-pace-asian-youth-archery-championships"
+        },
+        {
+          "occhiello": "Trentino",
+          "titolo": "La Kosmos Rovereto vince la Coppa Italia giovanile",
+          "testo": "I giovani roveretani hanno battuto altri 15 Centri giovanili a Latisana. Per la società è il terzo titolo nazionale.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/sport/2026/kosmos-rovereto-tiro-arco-coppa-italia"
+        }
+      ]
+    }
+  ],
+  "divano": "Buongiorno Elena! Fuori piove, dentro si legge. Questo è il primo numero: se qualcosa non ti piace, la redazione (cioè David) accetta reclami, purché accompagnati da un caffè."
+}
