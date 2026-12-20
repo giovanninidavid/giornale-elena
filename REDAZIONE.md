@@ -16,6 +16,7 @@ Il sito è statico (GitHub Pages): `index.html` legge `editions/index.json` e mo
 | id | titolo | contenuto |
 |---|---|---|
 | `italia` | Cronaca italiana | 4-5 notizie più importanti di cronaca/politica italiana. La prima è l'apertura. |
+| `trentino` | Trento e Alta Valsugana | 4-6 notizie di cronaca locale: Trento città e Alta Valsugana (Pergine, Baselga di Piné, Bedollo, Levico, Caldonazzo, Civezzano, Tenna, Fornace…). Fonti: ildolomiti.it, ladige.it/territori/pergine, ladige.it/territori/trento, iltquotidiano.it, ufficiostampa.provincia.tn.it. Controlla che siano dell'anno giusto. |
 | `mondo` | Dal mondo | **una notizia per continente**, con occhiello: Europa, Asia, Africa, Nord America, Sud America, Oceania |
 | `buone` | Buone notizie | 3-4 buone notizie |
 | `salute` | Salute e benessere | 3-4 notizie/studi utili, con tono pratico |
@@ -55,5 +56,5 @@ Non inventare mai fatti: ogni articolo deve avere `fonte` e `url` reali.
 }
 ```
 
-Icone sezioni: italia 🇮🇹, mondo 🌍, buone 🌱, salute 💚, moda 👗, arco 🏹.
+Icone sezioni: italia 🇮🇹, trentino 🏔️, mondo 🌍, buone 🌱, salute 💚, moda 👗, arco 🏹.
 Controlla che il JSON sia valido (`python3 -m json.tool`) prima del commit.

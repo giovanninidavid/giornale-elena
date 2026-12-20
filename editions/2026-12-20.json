@@ -69,6 +69,55 @@
       ]
     },
     {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Maltempo",
+          "titolo": "Weekend di pioggia, neve in quota e vento forte",
+          "testo": "Le precipitazioni si intensificano tra sabato e domenica. In montagna può cadere anche più di mezzo metro di neve, c'è pericolo valanghe e le raffiche possono arrivare a 100 km/h. Già giovedì erano caduti 20 centimetri a Vason e sul Bondone.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/meteo-week-end-di-pioggia-e-neve-in-quota-ne-potra-cadere-anche-piu-di-mezzo-metro-pericolo-valanghe-e-raffiche-di-vento-sino-a-100-chilometri-allora"
+        },
+        {
+          "occhiello": "Valsugana",
+          "titolo": "Camion contro auto nella galleria di Tenna, code in entrambe le direzioni",
+          "testo": "Lo scontro sulla statale della Valsugana ha bloccato il traffico per diverso tempo. Nella stessa galleria un autoarticolato è sbandato contro la parete, per fortuna senza feriti.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/pauroso-scontro-in-galleria-sulla-valsugana-video-coinvolti-un-camion-e-unauto-traffico-il-tilt-lunghe-code-in-entrambe-le-direzioni"
+        },
+        {
+          "occhiello": "Pergine",
+          "titolo": "Rissa con l'accetta in piazza Gavazzi: respinti i ricorsi, saranno espulsi",
+          "testo": "Sono stati respinti i ricorsi dei due responsabili della rissa di fine maggio nel centro di Pergine.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/pergine-rissa-accetta-espulsione-stranieri"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Accoglienza al limite: oltre 140 persone in lista d'attesa",
+          "testo": "I servizi a bassa soglia per chi non ha una casa sono in grande difficoltà proprio nelle settimane più fredde. Sempre a Trento, un'auto è uscita di strada sotto il Doss Trento ed è finita alla base del monumento agli Alpini.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/a-trento-i-servizi-di-bassa-soglia-al-collasso"
+        },
+        {
+          "occhiello": "Levico",
+          "titolo": "Palloncini liberati a una festa, gli ambientalisti protestano",
+          "testo": "WWF, LAV e Plastic Free ricordano che in Trentino una legge provinciale vieta di liberare palloncini nell'aria.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/palloncini-levico-divieto-legge-trentino-ambiente"
+        },
+        {
+          "occhiello": "Per oggi",
+          "titolo": "Mercatini aperti a Pergine fino al 27 dicembre",
+          "testo": "\"Natale a Pergine\" anima il centro storico ogni weekend con bancarelle, laboratori e concerti, e chiude con la festa di Capodanno. Con questa pioggia sarebbe meglio un ombrello, oppure il divano.",
+          "fonte": "Visit Trentino",
+          "url": "https://www.visittrentino.info/it/guida/mercatini-di-natale/natale-a-pergine-mercatino-di-natale-di-pergine-valsugana-2026_e_54400143"
+        }
+      ]
+    },
+    {
       "id": "mondo",
       "titolo": "Dal mondo",
       "icona": "🌍",
