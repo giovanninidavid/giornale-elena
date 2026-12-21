@@ -1,0 +1,297 @@
+{
+  "data": "2026-12-21",
+  "numero": 2,
+  "giorno": "Lunedì 21 dicembre 2026",
+  "frase": "È lunedì, ma dal divano non si nota: ben tornata, Elena.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Lunedì 21",
+      "icona": "🌧️",
+      "cielo": "Pioggia debole al mattino, molte nuvole dal pomeriggio",
+      "min": 0,
+      "max": 2,
+      "note": "Vento debole. Alba 7:54, tramonto 16:32."
+    },
+    "domani": {
+      "giorno": "Martedì 22",
+      "icona": "☁️",
+      "cielo": "Nuvoloso fino al pomeriggio, poche nubi la sera",
+      "min": -1,
+      "max": 1,
+      "note": "Niente pioggia in vista, ma fa freddo. Vento debole."
+    },
+    "consiglio": "Calzini pesanti e pazienza: per mercoledì è previsto il sole, con 6 gradi.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Maltempo",
+          "titolo": "Piogge e frane al Nord, oggi il brutto tempo scende al Sud",
+          "testo": "Emilia-Romagna, Toscana e Liguria sono le regioni più colpite. Nel Pratese il Bisenzio è uscito dagli argini e ha allagato case e aziende, nel Senese ci sono state evacuazioni e la maratona di Pisa è stata annullata. Oggi piogge e temporali si estendono al Sud, con allerta arancione su parti di Emilia-Romagna, Friuli Venezia Giulia e Campania.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-_40f5c352-e914-4afa-8ade-da1ebc5c2b57.html"
+        },
+        {
+          "occhiello": "Politica",
+          "titolo": "Manovra, il governo mette la fiducia: si vota stasera",
+          "testo": "Alla Camera le dichiarazioni di voto cominciano oggi alle 18, poi i deputati votano la fiducia uno per uno. Il voto finale sul provvedimento è previsto per martedì sera.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+        },
+        {
+          "occhiello": "Lampedusa",
+          "titolo": "Ancora soccorsi in mare, muore una donna",
+          "testo": "Era stata trasferita in elisoccorso a Palermo con ustioni gravissime da idrocarburi. Le partenze dalla Libia continuano nonostante il mare in tempesta, e Sea Watch segnala una barca con circa 35 persone che non si riesce a rintracciare. Il mare mosso ha fermato anche le ricerche dei tre dispersi del naufragio dei giorni scorsi.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/raffica-di-sbarchi-con-mare-in-tempesta-a-lampedusa-muore-una-donna_7316b6d0-b0f5-4f2a-9f2f-b82d3a3d424f.html"
+        },
+        {
+          "occhiello": "Strade",
+          "titolo": "Fine settimana tragico: 25 vittime",
+          "testo": "È il conto provvisorio dell'osservatorio Asaps, da venerdì notte a domenica mattina. Quattordici avevano meno di 35 anni. L'appello per le feste è semplice: andare piano, lasciare stare il telefono e non bere se si guida.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/20/asaps-un-weekend-tragico-sulle-strade-italiane-con-25-vittime_c7424a5b-0cce-487a-96b6-10c5115bb014.html"
+        },
+        {
+          "occhiello": "Roma",
+          "titolo": "Mattarella a sorpresa alla messa del Papa",
+          "testo": "Leone XIV celebrava nella parrocchia di San Roberto Bellarmino, ai Parioli, che è anche quella della famiglia del presidente. Mattarella era lì in forma privata: un breve incontro con il Papa prima della messa e un lungo applauso dai fedeli.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/mattarella-a-sorpresa-alla-messa-del-papa-breve-incontro-con-leone_dc100c92-b0e1-490c-b377-34766784a022.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Maltempo",
+          "titolo": "Massi, alberi caduti e cantine allagate in tutta la provincia",
+          "testo": "Decine gli interventi dei vigili del fuoco. A Levico sono stati rimossi piante e rami, a Segonzano detriti dalla strada, e a Ravina e Mori l'acqua è entrata in alcuni locali. A Dro una frana è scesa sulla Gardesana.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/smottamenti-massi-sulle-strade-piante-e-rami-caduti-e-allagamenti-il-maltempo-flagella-il-trentino-decine-dinterventi-dei-vigili-del-fuoco-in-tutta-la-provincia"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Seicento Babbi Natale di corsa per il Santa Chiara",
+          "testo": "La Christmas Run ha colorato la città nonostante il cielo grigio. Parte del ricavato va alla Neuropsichiatria infantile dell'ospedale, per comprare un holter EEG che aiuta a diagnosticare l'epilessia.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/trento/christmas-run-centinaia-di-babbi-natale-colorano-trento-e-sostengono-il-schiara-il-grazie-di-ianeselli-f9zp81gj"
+        },
+        {
+          "occhiello": "Valsugana",
+          "titolo": "Auto si ribalta alle gallerie di Tenna: tre feriti, non gravi",
+          "testo": "È successo sabato, poco dopo mezzogiorno, sulla statale 47. A bordo c'erano un uomo di 57 anni, una donna di 55 e una ragazza di 19. Sono intervenuti anche i vigili del fuoco di Pergine, con code in entrambe le direzioni.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/momenti-di-paura-lungo-la-valsugana-unauto-sbanda-e-si-cappotta-in-galleria-tre-persone-ferite-e-traffico-in-tilt"
+        },
+        {
+          "occhiello": "Civezzano",
+          "titolo": "Asilo nido più caro da gennaio, genitori scontenti",
+          "testo": "La retta massima a tempo pieno passa da circa 380 a 482 euro al mese, quella part time da 153 a 337. Le famiglie, anche di Fornace, contestano il poco preavviso. Il sindaco risponde che gli importi erano fermi da oltre 12 anni e che ora sono in linea con quelli di Baselga.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/asilo-nido-civezzano-aumenti-rette-famiglie"
+        },
+        {
+          "occhiello": "Meano",
+          "titolo": "Ladri due notti di fila al campo cinofilo",
+          "testo": "Prima sono spariti computer e attrezzi per circa 5 mila euro, poi i ladri hanno divelto le finestre e rubato del cibo. Il centro, gestito da volontarie, resta chiuso qualche giorno e ha aperto una raccolta fondi.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/due-incursioni-in-due-notti-al-campo-cinofilo-di-meano-prima-il-furto-da-5mila-euro-poi-le-finestre-sfondate-si-vede-che-non-e-bastato-se-avete-visto-qualcosa-contattateci"
+        },
+        {
+          "occhiello": "Sotto casa",
+          "titolo": "I presepi di Miola riaprono il 26 dicembre",
+          "testo": "Dopo la pausa di questi giorni, il Paese dei Presepi sarà aperto tutti i giorni da Santo Stefano al 6 gennaio, dalle 10:30 alle 17:30. Data da segnare: il 3 gennaio c'è la Festa del Tortel di Patate.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/pergine/miola-si-veste-di-magia-tornano-i-presepi-il-trenino-e-le-feste-di-natale-azx41jst"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Francia, negozi semivuoti nell'ultimo sabato prima di Natale",
+          "testo": "I commercianti stimano la metà dei clienti nei centri città, dopo settimane di proteste contro il caro vita. Sabato in piazza c'erano circa 73 mila persone, meno delle settimane precedenti, e gli arresti sono stati più di 660.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/la-francia-dopo-le-proteste-per-i-negozianti-i-clienti-calati-del-50-nellultimo-weekend-pr"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Libano, spari a Beirut dopo il raduno di Hezbollah",
+          "testo": "Almeno due morti e cinque feriti gravi mentre la folla lasciava la manifestazione contro il disarmo del gruppo. In piazza c'erano tra 150 e 200 mila persone. Non è ancora chiaro che cosa abbia provocato la sparatoria.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/libano-in-200mila-protestano-con-hezbollah-a-beirut-contro-il-disarmo-poi-una-sparatoria-2"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Ebola in Congo, l'OMS chiede tregue umanitarie",
+          "testo": "Il direttore dell'OMS è andato nel Nord Kivu. I casi confermati sono più di 13.300 e i morti oltre 6.700: dopo gli attacchi armati di novembre i contagi sono raddoppiati. Per curare i malati, dice, serve che si smetta di sparare.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/il-capo-delloms-in-congo-orientale-colpito-dallebola-e-chiede-tregue-umanitarie"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Stati Uniti, il Senato boccia la legge sulla difesa",
+          "testo": "Servivano 60 voti, ne sono arrivati 56. Il testo, da circa mille miliardi di dollari, viene rinnovato ogni anno dal 1961. I democratici si sono opposti soprattutto per i costi e la durata della guerra con l'Iran.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/trillion-dollar-defence-bill-fails-us-senate/107522076"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Cile e Argentina litigano per una nave",
+          "testo": "Il cargo cileno Danstar, diretto alle Falkland, ha fatto saltare il vertice sull'energia tra i due Paesi. Buenos Aires pretende che le navi per le isole chiedano il permesso, Santiago risponde che si tratta di un'attività privata.",
+          "fonte": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Australia, attacco informatico al ministero dell'Interno",
+          "testo": "Alcuni moduli e portali online sono stati spenti per precauzione. Non si sa ancora chi sia stato né quali servizi siano coinvolti. Nelle ultime settimane sono state colpite più di 60 organizzazioni australiane.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Atene",
+          "titolo": "Babbi Natale di corsa, da 4 mesi a 93 anni",
+          "testo": "Una corsa benefica di 2,8 chilometri nel centro storico, con l'Acropoli sullo sfondo e parecchi cani al seguito. Niente cronometri né record, ha detto il sindaco. Parte delle iscrizioni aiuterà chi è in difficoltà.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/atene-corsa-di-babbi-natale-di-tutte-le-eta-per-beneficenza"
+        },
+        {
+          "occhiello": "Energia",
+          "titolo": "Dal carbone alle batterie",
+          "testo": "Il Regno Unito ha chiuso con il carbone nel 2024. Oggi un terzo degli allacciamenti alla rete delle vecchie centrali serve a grandi batterie che immagazzinano elettricità.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Canada",
+          "titolo": "Dove passano i bisonti tornano le api rare",
+          "testo": "In un'area del Manitoba con circa 6 mila bisonti i ricercatori hanno trovato due specie rare di api. Il merito, dicono, è dei bisonti, che creano ambienti molto diversi tra loro.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Longevità",
+          "titolo": "Nel Regno Unito non si è mai vissuto così a lungo",
+          "testo": "L'aspettativa di vita alla nascita tocca il record: 83,3 anni per le bambine e 79,4 per i bambini.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Influenza",
+          "titolo": "Il picco è atteso dopo Natale",
+          "testo": "L'ultima settimana ha contato circa 670 mila infezioni respiratorie. Secondo il virologo Pregliasco il massimo arriverà più probabilmente nelle prime due settimane di gennaio. I consigli: arieggiare le stanze, non andare a trovare persone fragili se si ha la tosse e non prendere antibiotici a caso.",
+          "fonte": "Open",
+          "url": "https://www.open.online/2026/12/19/influenza-pregliasco-natale-capodanno-picco/"
+        },
+        {
+          "occhiello": "Vaccino",
+          "titolo": "A dicembre non è troppo tardi",
+          "testo": "La protezione arriva in circa due settimane e il virus può circolare fino a marzo o aprile. Dopo l'iniezione possono comparire un po' di febbre, stanchezza o dolore al braccio, per uno o due giorni. Per i dubbi personali c'è il medico di famiglia.",
+          "fonte": "Sky TG24",
+          "url": "https://tg24.sky.it/salute-e-benessere/2026/12/17/vaccino-antinfluenzale-dicembre-cosa-sapere"
+        },
+        {
+          "occhiello": "A tavola",
+          "titolo": "Le feste secondo l'Istituto superiore di sanità",
+          "testo": "Tre idee: varietà nel piatto, con più legumi, verdura e pesce; mangiare con calma insieme a chi si vuole bene; una passeggiata dopo pranzo, se la salute lo permette. E riposare a dovere: qui il divano è praticamente prescritto.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/11/varieta-alimentare-vicinanza-e-vita-attiva-per-restare-in-salute-durante-le-feste_64f95390-64b7-4fe2-8439-1ea919656cdf.html"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Organi stampati in 3D per allenare i chirurghi",
+          "testo": "Una giovane azienda spagnola riproduce in idrogel organi realistici, anche con tumori, partendo dalle immagini mediche. Servono per esercitarsi, non per i trapianti: di tessuto vivo non ce n'è.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/20/additive-3d-la-startup-navarra-che-stampa-organi-3d-realistici-per-allenare-i-chirurghi"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Parigi",
+          "titolo": "Uomo, 68 marchi in passerella a gennaio",
+          "testo": "La settimana della moda maschile va dal 19 al 24 gennaio. Jacquemus torna in calendario la domenica, mentre mancano nomi come Givenchy, Berluti e Isabel Marant.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Paris-fashion-week-grace-wales-bonner-debutta-da-hermes-e-jacquemus-torna-in-primo-piano-in-un-calendario-rinnovato,1894535.html"
+        },
+        {
+          "occhiello": "Montagna",
+          "titolo": "I Marras ambasciatori dell'ONU per le terre alte",
+          "testo": "Antonio e Patrizia Marras sono stati premiati a New York per l'impegno a favore dell'artigianato di montagna. Quest'anno hanno creato una collezione con quattro gruppi di artigiane del Kirghizistan.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Antonio-e-patrizia-marras-nominati-ambasciatori-della-mountain-partnership-delle-nazioni-unite,1894259.html"
+        },
+        {
+          "occhiello": "Colore",
+          "titolo": "Il 2027 sarà acquamarina",
+          "testo": "Pantone ha scelto Aqua Splash come colore dell'anno, dopo il bianco Cloud Dancer del 2026. Un'idea per i regali dell'ultimo minuto, o per un cuscino nuovo.",
+          "fonte": "ANSA / FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Il-colore-pantone-2027-e-aqua-splash-,1889736.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Sharjah",
+          "titolo": "Asiatici giovanili, altri cinque ori per l'India",
+          "testo": "Nishtha Gupta e Devansh Singh ne hanno vinti tre a testa nel torneo. L'India guida il medagliere con 14 medaglie, 8 delle quali d'oro.",
+          "fonte": "Vartha Bharati",
+          "url": "https://english.varthabharati.in/sports/nishtha-devansh-claim-hat-tricks-of-gold-as-india-add-five-titles-at-asian-youth-archery-championships-2300147"
+        },
+        {
+          "occhiello": "Indoor",
+          "titolo": "Tsybikzhapov batte un campione olimpico a Singapore",
+          "testo": "Il russo ha vinto l'arco ricurvo superando 6-4 il coreano Ku Bonchan, oro a Rio 2016. Tra le donne successo della giapponese Ruka Uehara. Il circuito al coperto riprende negli Stati Uniti dall'8 al 10 gennaio.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202747/tsybikzhapov-secures-maiden-title-holds-korean-challenge-singapore-indoor-world-series"
+        },
+        {
+          "occhiello": "Il personaggio",
+          "titolo": "Dunya Yenihayat, oro olimpico giovanile a 17 anni",
+          "testo": "La turca ha vinto ai Giochi giovanili di Dakar allo spareggio, dopo aver perso un solo set in tutte le sfide precedenti. Per lei è una medaglia più importante di quella vinta a Roma.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202744/youth-olympic-games-gold-most-special-moment-yenihayat"
+        }
+      ]
+    }
+  ],
+  "divano": "Buongiorno Elena! Mancano quattro giorni a Natale. Se la lista delle cose da fare è lunga, comincia da quella più importante: finire il caffè, con calma."
+}
