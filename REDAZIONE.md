@@ -28,6 +28,8 @@ Il meteo (Baselga di Piné, oggi e domani) va nel campo `meteo` (non nelle sezio
 
 ## Tono
 
+**Elena non beve caffè**: a colazione prende il tè, spesso con fette biscottate e Nutella oppure con i biscotti. Nelle battute e nei pensierini non nominare mai il caffè: usa tè, fette biscottate, Nutella, biscotti.
+
 Leggero e gentile, a volte ironico (il nome prende in giro bonariamente la lettrice che legge dal divano), mai offensivo.
 Notizie brutte riportate con sobrietà. `frase` = una riga di benvenuto spiritosa; `divano` = un "pensierino dal divano" breve e affettuoso.
 Non inventare mai fatti: ogni articolo deve avere `fonte` e `url` reali.

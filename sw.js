@@ -1,5 +1,5 @@
 // Il Quotidiano dal Divano: funziona anche offline con i numeri già letti
-const CACHE = "divano-v1";
+const CACHE = "divano-v2";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
