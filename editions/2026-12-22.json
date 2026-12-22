@@ -1,0 +1,276 @@
+{
+  "data": "2026-12-22",
+  "numero": 3,
+  "giorno": "Martedì 22 dicembre 2026",
+  "frase": "Da ieri le giornate si allungano: un minuto di luce in più, da passare comodamente sul divano.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Martedì 22",
+      "icona": "☁️",
+      "cielo": "Cielo in gran parte nuvoloso",
+      "min": 0,
+      "max": 4,
+      "note": "Niente pioggia prevista, ma resta grigio e freddo."
+    },
+    "domani": {
+      "giorno": "Mercoledì 23",
+      "icona": "☀️",
+      "cielo": "Soleggiato",
+      "min": -1,
+      "max": 5,
+      "note": "Mattina sotto zero: attenzione al ghiaccio, poi sole."
+    },
+    "consiglio": "Oggi sciarpa e tè bollente; domani, se esci, approfitta del sole di metà giornata.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Politica",
+          "titolo": "Manovra, oggi il voto finale alla Camera",
+          "testo": "È la giornata decisiva per la legge di bilancio: dopo la fiducia, Montecitorio vota oggi il via libera definitivo. In agenda anche un Consiglio dei ministri.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/accadeoggi_dd38a7d3-309c-4e12-a6b9-d7b1590e0cf6.html"
+        },
+        {
+          "occhiello": "Quirinale",
+          "titolo": "Mattarella: «L'informazione è un bene comune»",
+          "testo": "Negli auguri di fine anno alle alte cariche dello Stato, il presidente ha chiesto di difendere l'informazione anche dalle notizie false e di adeguare presto le leggi italiane al regolamento europeo sulla libertà dei media. Ha anche invitato a moderare i toni, soprattutto in un anno di elezioni.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/mattarella-informazione-e-bene-comune-va-garantita-anche-contro-le-fake-news_ccd58bb2-3ddb-4902-9586-d1ae34d860d8.html"
+        },
+        {
+          "occhiello": "Centrosinistra",
+          "titolo": "Il «campo largo» trova l'accordo sul programma",
+          "testo": "I partiti del centrosinistra hanno firmato un programma comune su lavoro, sanità, welfare, fisco, ambiente e migranti. Sulla patrimoniale si parla ora di un «contributo di solidarietà» dei super ricchi; le primarie sono attese a febbraio.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma-sintesi-per-litalia_e11ae75e-44d3-4648-b098-7846714b8904.html"
+        },
+        {
+          "occhiello": "Consumatori",
+          "titolo": "Antitrust, indagine su Google e Microsoft",
+          "testo": "L'Autorità garante della concorrenza ha aperto due istruttorie: una sugli abbonamenti all'intelligenza artificiale Gemini di Google, per limiti d'uso poco chiari e cambiati senza preavviso, l'altra su Xbox Game Pass di Microsoft, per i nuovi tetti orari al gioco in cloud.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/21/abbonamenti-a-servizi-digitali-e-ia-istruttoria-antitrust-a-google-e-microsoft_c49f6dd2-c7c9-4e49-b711-72e6eefae281.html"
+        },
+        {
+          "occhiello": "Maltempo",
+          "titolo": "Abruzzo, a Scanno una frana trascina la strada nel lago",
+          "testo": "Il maltempo degli ultimi giorni ha provocato una frana a Scanno, in provincia dell'Aquila: un tratto di strada è crollato dentro il lago.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/videogallery/italia/2026/12/21/maltempo-a-scanno-una-frana-fa-crollare-la-strada-dentro-al-lago_14c3418a-3912-47ea-a57c-46f739c1fbb8.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Meteo",
+          "titolo": "Finita la pioggia, arriva il gelo",
+          "testo": "Dopo giorni di pioggia e neve in quota, Meteotrentino prevede precipitazioni in calo e gelate anche a bassa quota fino a Natale; tra Natale e Santo Stefano vento da nord e aria più mite. In montagna resta alta l'attenzione per le valanghe: a Malga Bissina la neve supera il metro.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/oltre-1-metro-di-neve-a-malga-bissina-quota-1780-e-attenzione-alle-valanghe-prossimi-giorni-arriva-il-gelo-ma-si-cambia-tra-natale-e-santo-stefano"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Sbanda nella galleria di Piedicastello: due in ospedale",
+          "testo": "Ieri verso le 13 un'auto è finita fuori controllo nella galleria della tangenziale, in direzione sud. Due persone sono state portate in ospedale e la galleria è rimasta chiusa, con traffico in tilt.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/perde-il-controllo-dellauto-e-sbanda-in-galleria-momenti-di-paura-in-tangenziale-in-azione-i-soccorsi-una-persona-in-ospedale-e-traffico-in-tilt"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Risse e spray al peperoncino: locale chiuso 15 giorni",
+          "testo": "Il questore ha sospeso la licenza di un locale del centro dopo ripetuti episodi di violenza dentro e fuori. Contestato anche l'uso di addetti alla sicurezza senza il patentino previsto dalla legge.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/trento-locale-sospensione-licenza-risse-sicurezza"
+        },
+        {
+          "occhiello": "Autonomia",
+          "titolo": "La stretta di mano De Gasperi-Gruber diventa scultura",
+          "testo": "Gli studenti del Liceo artistico Vittoria hanno realizzato un'opera per gli 80 anni dell'Accordo di Parigi del 1946. È stata svelata ieri ed è esposta nel Palazzo della Regione, in piazza Dante.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/societa/2026/ottantanni-di-autonomia-lunedi-21-dicembre-la-svelatura-dellopera-del-liceo-vittoria-dedicata-allaccordo-de-gasperi-gruber"
+        },
+        {
+          "occhiello": "Caldonazzo",
+          "titolo": "Auto contro il guardrail sulla statale",
+          "testo": "Nei giorni scorsi, di notte, un'auto è uscita di strada vicino a Costa di Caldonazzo e una lama del guardrail è entrata nell'abitacolo. Il conducente è stato estratto e soccorso; sul posto i vigili del fuoco di Caldonazzo, Tenna e Levico.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/incidente-auto-caldonazzo-valsugana-guardrail"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Serbia, arrestato l'ex premier Vučević",
+          "testo": "La procura di Novi Sad ha arrestato l'ex primo ministro e altre otto persone per abuso d'ufficio e riciclaggio. L'accusa riguarda terreni pagati troppo, quando era sindaco, per una strada mai costruita.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/serbias-former-pm-milos-vucevic-arrested-for-alleged-corruption-officials-say"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Thailandia, 240 migranti trovati su isole deserte",
+          "testo": "La polizia li ha scoperti vicino a Krabi dopo la fuga di due uomini da un campo nella giungla dove i trafficanti chiedevano riscatti. Erano stati attirati con la promessa di un lavoro in Malesia; un arresto, altri due ricercati.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/thailand-finds-240-migrants-on-uninhabited-islands-amid-human-trafficking-probe"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Egitto, in mostra il ventaglio di Tutankhamon",
+          "testo": "L'unico ventaglio del faraone con le piume di struzzo ancora intatte è esposto al Grande Museo Egizio di Giza, dopo un anno di restauro. Per spostarlo in sicurezza si sono usati scansioni laser e stampa 3D.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/once-deemed-too-delicate-to-move-tutankhamuns-only-surviving-ostrich-feather-fan-goes-on-d"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Usa, via libera ai nomi DOP italiani come marchi generici",
+          "testo": "Secondo Euronews, la nuova legge agricola americana consente ai produttori statunitensi di usare alcuni nomi delle DOP italiane come denominazioni generiche.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/us-farm-bill-lets-american-producers-use-italian-dop-names-as-generic-brands"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Ecuador, alluvioni sulla costa: almeno 19 morti",
+          "testo": "A San Vicente, nella provincia di Manabí, piogge legate a El Niño hanno causato inondazioni e colate di fango. Il prefetto parla di almeno 27 vittime.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/death-toll-in-coastal-town-in-western-ecuador-battered-by-el-nino-rises-to-19-as-more-vict"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Australia, un paese di 13 abitanti e la sua paletta gigante",
+          "testo": "Kingoonya, nell'entroterra del South Australia, ha costruito una scultura a forma di gigantesca paletta acchiappamosche. Spera così di convincere gli automobilisti a fermarsi.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/21/australian-town-of-13-people-builds-giant-fly-swat-to-lure-tourists"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Puglia",
+          "titolo": "La sindaca porta il panettone a tutto il paese",
+          "testo": "A Celle di San Vito, 140 abitanti nel Foggiano, la sindaca e un gruppo di ragazzi vestiti da Babbo Natale hanno consegnato un panettone a ogni famiglia. Sull'albero, le foto degli ultimi dieci bambini nati in paese.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/puglia/notizie/2026/12/21/la-sindaca-porta-i-panettoni-ai-140-abitanti-di-celle-san-vito_06284154-4fcb-4cbf-baef-7f79ba40e416.html"
+        },
+        {
+          "occhiello": "Carceri",
+          "titolo": "I dolci dei detenuti si comprano online",
+          "testo": "Da Cotti in Fragranza a Dolci Evasioni: i prodotti preparati nelle carceri italiane arrivano sul web, un modo per dare lavoro e una seconda possibilità.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/da-cotti-in-fragranza-a-dolci-evasioni-online-i-prodotti-dei-detenuti_40f906d1-ccbf-431d-9709-0259d1f0b52c.html"
+        },
+        {
+          "occhiello": "Famiglia",
+          "titolo": "Meno nonni, ma sempre più presenti",
+          "testo": "Secondo l'Istat i nonni sono meno numerosi di un tempo, ma partecipano di più alla vita delle famiglie.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/istat-ci-sono-sempre-meno-nonni-ma-sempre-piu-presenti_5ee60361-1957-44fe-a16e-dc88aaf164ee.html"
+        },
+        {
+          "occhiello": "Economia",
+          "titolo": "La Slovenia, vicina di casa, prima della classe",
+          "testo": "Nella classifica dell'Economist sulle economie dell'OCSE andate meglio nel 2026, la Slovenia è al primo posto, davanti a Corea del Sud, Portogallo, Danimarca e Grecia.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Tumore al seno, il freddo al posto del bisturi",
+          "testo": "La crioablazione distrugge il tumore congelandolo: in uno studio su oltre 160 donne con tumori piccoli e iniziali non si sono viste recidive a circa sette mesi. Gli esperti invitano alla prudenza: servono dati a cinque anni.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/21/crioablazione-il-freddo-come-alternativa-al-bisturi-per-i-tumori-al-seno_a603715f-f26b-41d1-907a-c3fa4a492fb2.html"
+        },
+        {
+          "occhiello": "Virus",
+          "titolo": "Cina, tre casi di MERS: cosa sapere",
+          "testo": "Sono i primi nel Paese dal 2015, a Urumqi. Il virus passa soprattutto dai dromedari; il contagio tra persone è possibile con contatti stretti, ma tra i contatti seguiti finora non ci sono altri casi e l'OMS valuta il rischio globale «moderato».",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/21/what-is-mers-china-confirms-three-cases-of-the-virus-for-the-first-time-since-2015"
+        },
+        {
+          "occhiello": "Luce",
+          "titolo": "Passato il solstizio, le giornate si allungano",
+          "testo": "Ieri è stato il giorno più corto dell'anno. Da oggi la luce cresce piano piano: un buon motivo per una passeggiata nelle ore di sole.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/21/e-il-solstizio-dinverno-il-giorno-piu-breve-dellanno_bee33250-b68e-4316-bf1c-388d3cddbf09.html"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Parigi",
+          "titolo": "Alta moda, debutta Hermès",
+          "testo": "La settimana dell'Alta Moda di Parigi, dal 25 al 28 gennaio 2027, avrà Hermès per la prima volta in calendario come ospite. Torna Atelier Versace, mentre mancano Giambattista Valli e Balenciaga.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Haute-couture-di-parigi-hermes-e-atelier-versace-nel-calendario-ufficiale,1894495.html"
+        },
+        {
+          "occhiello": "Borsa",
+          "titolo": "Zara supera Louis Vuitton",
+          "testo": "Inditex, il gruppo di Zara, vale ora in Borsa più di LVMH: circa 180 miliardi di euro contro 179,6.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Inditex-supera-lvmh-in-borsa,1893781.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Brisbane 2032",
+          "titolo": "Arco raccomandato per le Olimpiadi australiane",
+          "testo": "World Archery annuncia che il tiro con l'arco è stato raccomandato per il programma olimpico di Brisbane 2032.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202751/archery-recommended-inclusion-brisbane-2032-olympic-programme"
+        },
+        {
+          "occhiello": "Commonwealth",
+          "titolo": "Ritorno ai Giochi del 2030",
+          "testo": "Il tiro con l'arco tornerà nel programma dei Giochi del Commonwealth di Amdavad 2030, in India.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202749/archery-confirmed-amdavad-2030-commonwealth-games"
+        },
+        {
+          "occhiello": "Sviluppo",
+          "titolo": "Aperte le domande per i programmi 2027",
+          "testo": "La federazione internazionale ha aperto le candidature ai programmi di sviluppo per il 2027; tra le iniziative, un corso per allenatori per avvicinare donne e ragazze all'arco in Kosovo.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202755/applications-open-world-archerys-2027-development-programmes"
+        }
+      ]
+    }
+  ],
+  "divano": "Buongiorno Elena! Mancano tre giorni a Natale e fuori è grigio: è il tempo giusto per un tè caldo, i biscotti a portata di mano e il campanello che, chissà, potrebbe suonare per un ultimo pacco."
+}
