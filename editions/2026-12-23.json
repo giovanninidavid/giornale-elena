@@ -1,0 +1,262 @@
+{
+  "data": "2026-12-23",
+  "numero": 4,
+  "giorno": "Mercoledì 23 dicembre 2026",
+  "frase": "Antivigilia di Natale: il sole è tornato, il tè è in caldo e le fette biscottate aspettano solo la Nutella.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Mercoledì 23",
+      "icona": "☀️",
+      "cielo": "Sereno al mattino, poco nuvoloso nel pomeriggio, nubi in aumento la sera",
+      "min": -1,
+      "max": 5,
+      "note": "Alba sotto zero: occhio al ghiaccio. Niente pioggia, vento debole."
+    },
+    "domani": {
+      "giorno": "Giovedì 24",
+      "icona": "☁️",
+      "cielo": "Cielo in gran parte nuvoloso per tutta la giornata",
+      "min": 0,
+      "max": 6,
+      "note": "Vigilia grigia ma asciutta, vento debole da sud-est."
+    },
+    "consiglio": "Oggi è la giornata buona per una passeggiata al sole di mezzogiorno; domani si sta benissimo a casa, tra tè e biscotti.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Politica",
+          "titolo": "Manovra, sì della Camera: ora tocca al Senato",
+          "testo": "Ieri sera Montecitorio ha approvato la legge di bilancio con 210 voti favorevoli e 139 contrari. Il testo passa ora a Palazzo Madama per l'ultimo via libera. Durante il dibattito le opposizioni hanno attaccato le tante micro-norme, chiedendo di ritirare quella che chiamano «legge mancia».",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html"
+        },
+        {
+          "occhiello": "Governo",
+          "titolo": "Il Consiglio dei ministri approva il Milleproroghe",
+          "testo": "Il governo ha dato il via libera al decreto Milleproroghe, il consueto provvedimento di fine anno che rinvia scadenze e termini. Approvata anche la nota di variazione al bilancio, passaggio necessario per chiudere la manovra.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/via-libera-del-consiglio-dei-ministri-al-decreto-milleproroghe_6490564f-4bcf-4bf5-b10c-8458d63da216.html"
+        },
+        {
+          "occhiello": "Migranti",
+          "titolo": "Lampedusa, sale a 20 il bilancio del naufragio",
+          "testo": "È stato recuperato il corpo di un altro bambino dopo il naufragio di un barcone finito contro gli scogli a Cala Maluk. Le vittime sono ora 20 e due persone risultano ancora disperse.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/naufragio-a-lampedusa-recuperato-il-corpo-di-un-bambino_db22fa99-ae73-4ef9-8d11-29cb7c997e4c.html"
+        },
+        {
+          "occhiello": "Meteo",
+          "titolo": "Natale col sole su gran parte d'Italia",
+          "testo": "Dopo gli ultimi piovaschi al Sud, vigilia e Natale dovrebbero essere stabili e soleggiati. Al Centro-Nord cieli sereni, con qualche banco di nebbia al mattino in pianura padana.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/il-natale-sara-soleggiato-ultimi-piovaschi-tra-oggi-e-domani_1890b297-c927-47dc-aeb3-88602a911b0b.html"
+        },
+        {
+          "occhiello": "Cinema",
+          "titolo": "«L'estranea» di Strippoli tra i migliori film internazionali dell'anno",
+          "testo": "La rivista americana Variety ha inserito il film italiano «L'estranea» di Strippoli tra i 20 migliori film internazionali del 2026. Una bella soddisfazione per il cinema di casa nostra.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/lestranea-di-strippoli-tra-i-20-migliori-film-internazionali-del-2026-per-variety_1959bae1-890c-4632-bc81-d45efd46e037.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Pergine",
+          "titolo": "Luana di Pergine ad «Affari Tuoi»: vince 75mila euro",
+          "testo": "Luana, responsabile di un discount di Pergine, è stata protagonista con la mamma Paola della puntata di lunedì su Rai1. Ha chiesto 75mila euro e il «Dottore» ha accettato, ma nel suo pacco c'era il premio massimo da 300mila. Un bel regalo di Natale comunque!",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/pergine/affari-tuoi-luana-di-pergine-vince-75mila-euro-ma-nel-pacco-ne-aveva-300mila-r77qv6kw"
+        },
+        {
+          "occhiello": "Civezzano",
+          "titolo": "Autovelox sulla Valsugana, arriva una denuncia",
+          "testo": "L'associazione Altvelox ha presentato una denuncia contro il Comune di Civezzano e altri enti per l'autovelox sulla statale 47 a Mochena, attivo da fine ottobre. Contesta i dati sugli incidenti usati per giustificarlo e alcuni documenti tecnici.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/autovelox-civezzano-denuncia-altvelox-irregolarita-trento"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Un presepe contro la dipendenza da smartphone",
+          "testo": "Davanti alla chiesa del Santissimo, in corso III Novembre, l'Oratorio ha allestito un presepe che mette a confronto la Sacra Famiglia con una famiglia moderna chiusa in gabbia, ognuno con il telefono in mano. Un invito a staccare lo sguardo dallo schermo.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/presepe-trento-smartphone-dipendenza-tecnologia"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Natale in carcere, il vescovo Tisi: «Non sarete mai uno scarto»",
+          "testo": "L'arcivescovo Lauro Tisi ha celebrato la messa di Natale nel carcere di Spini di Gardolo, invitando i detenuti a non farsi definire dai propri errori. La visita si è chiusa alla pizzeria sociale Tavolo 27, dove lavorano persone in percorsi di reinserimento.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/trento/natale-in-carcere-a-trento-il-vescovo-tisi-ai-detenuti-non-sarete-mai-uno-scarto-u25kt3n7"
+        },
+        {
+          "occhiello": "Caldonazzo",
+          "titolo": "Tamponamento a Caldonazzo, tre donne ferite",
+          "testo": "Un tamponamento tra auto a Caldonazzo ha causato il ferimento di tre donne. La più grave, un'ottantunenne, è stata trasportata in ospedale con l'elicottero.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/incidente-caldonazzo-tamponamento-auto-ferite-donne"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Grecia, un grande mosaico nella scuola di Aristotele",
+          "testo": "Gli archeologi hanno riportato alla luce un ampio mosaico di ciottoli nel sito dove Aristotele fu maestro del giovane Alessandro Magno.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/late-registration-ancient-mosaic-found-in-greek-school-where-aristotle-taught-alexander-th"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Corea del Nord, Kim promette più armi nucleari",
+          "testo": "Alla riunione di fine anno del partito, il leader Kim Jong Un ha annunciato di voler rafforzare ancora l'arsenale nucleare, senza alcuna intenzione di fermarsi.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Egitto, scoperta a Saqqara una tomba legata alla famiglia di Ramses II",
+          "testo": "Gli archeologi egiziani hanno individuato un nuovo sito di sepoltura collegato alla famiglia reale di Ramses II, ha annunciato il governo.",
+          "fonte": "Africanews",
+          "url": "http://www.africanews.com/2026/12/22/egyptian-archaeologists-uncover-new-burial-site-linked-to-ramses-iis-family/"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "SpaceX, doppio «acchiappo» per Starship",
+          "testo": "Per la prima volta SpaceX è riuscita a recuperare al volo sia il booster sia lo stadio superiore della sua Starship, un passo avanti verso i razzi completamente riutilizzabili.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/spacex-completes-historic-double-catch-of-starship-upper-stage-and-booster"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Perù, nuova frana legata a El Niño: almeno 23 morti",
+          "testo": "Una colata di fango provocata dalle piogge di El Niño ha causato almeno 23 vittime in Perù, mentre anche l'Ecuador fa i conti con frane e alluvioni.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/new-peru-mudslide-linked-to-el-nino-leaves-at-least-23-dead"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Australia, Albanese: attacchi informatici sempre più rapidi",
+          "testo": "Il primo ministro australiano Anthony Albanese ha avvertito che i cyberattacchi stanno crescendo per velocità e sofisticazione.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/22/australian-pm-albanese-warns-cyberattacks-increasing-in-speed-and-sophistication"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Scienza",
+          "titolo": "Un astrofilo italiano scopre un'esplosione stellare",
+          "testo": "Giuseppe Conzo, del Gruppo Astrofili Palidoro, analizzando i dati pubblici del telescopio Vera Rubin in Cile ha individuato un nuovo oggetto, probabilmente una supernova, nella costellazione dell'Orologio. Le stelle si guardano anche dal divano!",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/22/un-astrofilo-italiano-scopre-unesplosione-stellare-distante-milioni-di-anni-luce_337d9689-6691-4752-b371-53eb3654dd5e.html"
+        },
+        {
+          "occhiello": "Musica",
+          "titolo": "MagoS e la mamma Mamalù, il primo duetto",
+          "testo": "Il cantante MagoS, che ha l'autismo, e sua madre Luisa, che gli scrive le canzoni, hanno inciso insieme «Dove il mondo si ferma», un brano su come si sono scoperti a vicenda grazie alla musica. Uscirà a gennaio.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/22/un-duetto-inedito-con-mamalu-per-il-cantante-con-autismo-magos-video_2cb236f3-01d1-45cd-ae6e-78fa968032bb.html"
+        },
+        {
+          "occhiello": "Brasile",
+          "titolo": "Babbo Natale arriva in canoa",
+          "testo": "Vicino a Manaus, in Amazzonia, un Babbo Natale ha portato i regali in canoa ai bambini delle comunità lungo il fiume.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/22/santa-claus-brings-christmas-joy-to-remote-riverside-children-in-brazil"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Stili di vita",
+          "titolo": "Vivere sani richiede tempo: tra 10 e 22 ore al giorno",
+          "testo": "Uno studio brasiliano ha calcolato quanto tempo servirebbe per rispettare tutti i pilastri di uno stile di vita sano: sonno, movimento, alimentazione, gestione dello stress e relazioni. Il consiglio pratico: non serve la perfezione, ma costanza, a partire dai 150 minuti di attività fisica a settimana suggeriti dall'OMS.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html"
+        },
+        {
+          "occhiello": "Gravidanza",
+          "titolo": "Un esame del sangue di routine per la preeclampsia",
+          "testo": "I ricercatori hanno individuato un possibile segnale precoce di preeclampsia negli esami del sangue che si fanno normalmente a inizio gravidanza.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/routine-blood-test-could-help-flag-serious-pregnancy-complication"
+        },
+        {
+          "occhiello": "Famiglia",
+          "titolo": "Far assaggiare l'alcol ai bambini? Meglio di no",
+          "testo": "Secondo una nuova ricerca, i bambini a cui viene fatto assaggiare l'alcol hanno più probabilità di bere senza controllo da adolescenti. Un buon motivo per brindare con il succo di frutta.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/22/letting-children-taste-alcohol-may-increase-their-risk-of-unsupervised-teenage-drinking"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Tendenze",
+          "titolo": "Il colore del 2027 è un blu-verde",
+          "testo": "Da Armani a Chanel, le passerelle avevano già anticipato il colore Pantone dell'anno 2027: una tonalità tra il blu e il verde, da tenere d'occhio per sciarpe e maglioni.",
+          "fonte": "MF Fashion",
+          "url": "https://www.milanofinanza.it/fashion/da-armani-a-chanel-come-le-passerelle-hanno-anticipato-il-colore-pantone-2027-202612021151185583"
+        },
+        {
+          "occhiello": "Montagna",
+          "titolo": "Moschino e Rossignol insieme sulle piste",
+          "testo": "Il marchio italiano Moschino e Rossignol hanno lanciato una collezione di abbigliamento da sci in collaborazione: stile anche sulla neve.",
+          "fonte": "MF Fashion",
+          "url": "https://www.milanofinanza.it/fashion/moschino-e-rossignol-una-co-lab-per-lo-skiwear-202612021442354324"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Asia",
+          "titolo": "Sharjah, l'India supera Taipei agli Asiatici giovanili",
+          "testo": "Ai campionati asiatici giovanili di Sharjah, negli Emirati, le gare a squadre hanno permesso all'India di chiudere davanti a Taipei Cinese in un confronto molto serrato.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202757/team-events-lift-india-past-chinese-taipei-2026-asian-youth-archery-championships"
+        },
+        {
+          "occhiello": "Ritratti",
+          "titolo": "Dunya Yenihayat e il suo «momento più speciale»",
+          "testo": "World Archery racconta l'arciera Dunya Yenihayat, che ripercorre l'emozione della medaglia d'oro ai Giochi Olimpici Giovanili.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202744/youth-olympic-games-gold-most-special-moment-yenihayat"
+        }
+      ]
+    }
+  ],
+  "divano": "Buongiorno Elena! Oggi c'è il sole: ottimo per una passeggiata o, in alternativa, per un tè in poltrona vicino alla finestra. Domani è la vigilia: se il corriere suona ancora, fai finta di non sapere cosa c'è nel pacco."
+}
