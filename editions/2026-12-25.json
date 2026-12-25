@@ -1,0 +1,283 @@
+{
+  "data": "2026-12-25",
+  "numero": 6,
+  "giorno": "Venerdì 25 dicembre 2026",
+  "frase": "Buon Natale! Oggi il divano è ufficialmente zona protetta: tè caldo, biscotti e nessun obbligo tranne aprire i regali.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Venerdì 25",
+      "icona": "☁️",
+      "cielo": "In gran parte nuvoloso",
+      "min": 2,
+      "max": 8,
+      "note": "Natale grigio ma mite, venti deboli; possibili deboli nevicate solo in quota, oltre i 1200-1500 metri."
+    },
+    "domani": {
+      "giorno": "Sabato 26",
+      "icona": "☁️",
+      "cielo": "In gran parte nuvoloso",
+      "min": 3,
+      "max": 9,
+      "note": "Santo Stefano simile a oggi, con temperature ancora miti per la stagione."
+    },
+    "consiglio": "Niente neve sotto casa per il pranzo di Natale: basta una sciarpa per andare dai parenti, e al ritorno plaid e tè.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Vaticano",
+          "titolo": "Messa di Natale, il Papa: «Servire l'umanità dove è ferita e umiliata»",
+          "testo": "Nella Notte di Natale a San Pietro Leone XIV ha ricordato che Dio si è fatto uomo per camminare accanto alle persone e ha indicato la condivisione come criterio di vita. Prima della celebrazione ha salutato a sorpresa i fedeli in piazza. Dieci bambini da tutto il mondo lo hanno aiutato a deporre il Bambinello nella mangiatoia.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/vaticano/notizie/2026/12/24/il-papa-alla-messa-di-natale-a-san-pietro-servire-lumanita-dove-e-ferita_d41bd0d7-768b-43ea-b5c8-b65bdaea948d.html"
+        },
+        {
+          "occhiello": "Politica",
+          "titolo": "Gli auguri di Meloni: «Fermarsi, ringraziare, fare pace»",
+          "testo": "In un video sui social la presidente del Consiglio ha definito il Natale un momento di fede, tradizione e identità. Ha invitato a dedicare tempo a famiglia e amici, a fare pace con chi si ama, e ha rivolto un pensiero a chi è solo, lontano da casa o al lavoro nei servizi essenziali.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/24/meloni-natale-momento-importante-per-nostra-fede-tradizione-identita_6bb58aa0-b4d8-4688-834a-cade7ba603d6.html"
+        },
+        {
+          "occhiello": "Economia",
+          "titolo": "Manovra, dopo il sì della Camera il voto finale al Senato il 29",
+          "testo": "La legge di bilancio passa a Palazzo Madama: la commissione si riunisce domenica 27, l'Aula il 28 e il voto definitivo è previsto martedì 29 dicembre. Tra le misure: Quota 64 per le pensioni, un taglio Irpef temporaneo per i redditi medi, la cedolare secca sugli affitti dei negozi e l'esenzione dal bollo per un'auto fino a 80 kW.",
+          "fonte": "Fanpage",
+          "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-23-dicembre/"
+        },
+        {
+          "occhiello": "Migranti",
+          "titolo": "Il procuratore di Agrigento: «Il Paese riveda il suo atteggiamento sui migranti»",
+          "testo": "Alla vigilia di Natale il procuratore Giovanni Di Leo ha chiesto un ripensamento sul tema, riconoscendo però l'umanità di chi opera sul campo. La sua riflessione arriva dopo il naufragio del 18 dicembre a Lampedusa, in cui sono morti 21 migranti, soprattutto donne e bambini.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/24/procuratore-di-agrigento-da-rivedere-latteggiamento-del-paese-sui-migranti_67af70fc-a276-4798-9d50-3115052abfef.html"
+        },
+        {
+          "occhiello": "Cielo",
+          "titolo": "La Superluna di Natale, la più vicina dal 2018",
+          "testo": "Il plenilunio della Vigilia è stato il più ravvicinato alla Terra dal gennaio 2018: la Luna è apparsa circa l'8% più grande del solito, vicino alle stelle dei Gemelli. È la terza Superluna del 2026 e la serie prosegue a gennaio e febbraio: se stasera il cielo si apre, vale un'occhiata dalla finestra.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/24/natale-con-la-superluna-piu-grandee-spettacolare-dal-2018-_864a169c-6a7d-478c-a436-81b1a8a02b30.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Natale",
+          "titolo": "Il messaggio dell'arcivescovo Tisi: «Per tanti non è festa, ma nessuno è invisibile»",
+          "testo": "Nel tradizionale videomessaggio al Trentino, monsignor Lauro Tisi ha ricordato chi vive il Natale senza salute, casa o persone care. A tutti ha detto che per Dio nessuno è invisibile o da scartare, e che la nascita di Betlemme è un abbraccio fraterno nelle difficoltà.",
+          "fonte": "La Voce del Nordest",
+          "url": "https://www.lavocedelnordest.eu/natale-2026-vescovo-tisi-per-tanti-non-ha-il-colore-della-festa-ognuno-di-noi-e-incanto-e-meraviglia/"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Portela e centro storico, in arrivo controlli rafforzati",
+          "testo": "Il commissario del governo Isabella Fusiello ha concordato con le forze dell'ordine controlli «ad alto impatto» nella zona della Portela e in altre aree del centro segnate da degrado e microcriminalità. L'annuncio segue un fermo avvenuto nella notte tra il 23 e il 24 dicembre.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/trento-controlli-sicurezza-degrado-portela"
+        },
+        {
+          "occhiello": "Viabilità",
+          "titolo": "Tamponamento sulla Valsugana all'altezza di Pergine",
+          "testo": "Mercoledì 23 nel tardo pomeriggio due auto si sono scontrate sulla statale 47 in direzione Trento. Nessun ferito, ma lunghe code: sono intervenuti la polizia locale Alta Valsugana e i vigili del fuoco volontari.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/incidente-valsugana-pergine-traffico-auto"
+        },
+        {
+          "occhiello": "Pergine",
+          "titolo": "«Segreti di Natale» al Castello, fino al 10 gennaio",
+          "testo": "Al Castello di Pergine la mostra promossa da Fondazione CastelPergine racconta in quattro sale la vita del Cinquecento attraverso la figura di Dorothea Perl, tra costumi, tavole apparecchiate e documenti. La domenica visite guidate senza prenotazione, negli altri giorni su prenotazione telefonica.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/valsugana-primiero/natale-al-castello-di-pergine-un-viaggio-tra-i-segreti-e-la-vita-del-cinquecento-jykxaw3a"
+        },
+        {
+          "occhiello": "Solidarietà",
+          "titolo": "Villa Rosa, una parete d'arrampicata grazie a Riccardo",
+          "testo": "Il centro di riabilitazione di Pergine ha ricevuto una parete di arrampicata terapeutica, un guanto robotico e un elettrostimolatore, finanziati da una festa solidale nata dalla famiglia di Riccardo Fontana, vent'anni e una malattia rara, insieme alla Cassa Rurale Alta Valsugana. Il Comitato paralimpico la considera un primato nazionale.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/pergine/riccardo-20-anni-e-una-malattia-rara-grazie-a-lui-villa-rosa-ha-una-parete-di-arrampicata-lk8wuqdu"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Ucraina, tregua di Natale tra accuse reciproche",
+          "testo": "La tregua mediata dagli Stati Uniti è iniziata mercoledì sera e dura fino alla fine del 25 dicembre. Kiev e Mosca si accusano a vicenda di violazioni, soprattutto con droni e artiglieria lungo il fronte. Zelensky propone di prolungarla fino al 7 gennaio, ma il Cremlino dice che non se n'è parlato.",
+          "fonte": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Cina e Stati Uniti allungano di sei mesi la tregua commerciale",
+          "testo": "Dopo l'incontro tra Trump e Xi, Pechino ha confermato la proroga della tregua sui dazi fino al 10 luglio 2027, invece della scadenza del 10 gennaio. L'intesa mantiene bassi i dazi e allenta le restrizioni all'export, comprese quelle sulle terre rare.",
+          "fonte": "Africanews",
+          "url": "https://www.africanews.com/2026/12/24/china-and-us-agree-to-extend-trade-truce-by-six-months/"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Il Cairo è la città più inquinata del mondo, per il secondo giorno",
+          "testo": "Secondo la società svizzera IQAir, giovedì mattina le polveri sottili nella capitale egiziana superavano di oltre 82 volte il valore guida annuale dell'Oms. Il ministero dell'Ambiente attribuisce la cappa ai venti da sud e allo scarso ricambio d'aria, e invita i più fragili a evitare sforzi all'aperto.",
+          "fonte": "Africanews",
+          "url": "https://www.africanews.com/2026/12/24/cairo-tops-global-pollution-ranking-as-thick-haze-blankets-capital/"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Stati Uniti, tempesta sul viaggio della Vigilia",
+          "testo": "Allerta alluvioni per quasi 60 milioni di persone tra New England e costa atlantica, con Boston, New York e Filadelfia. Centinaia di voli ritardati o cancellati, soprattutto a Boston e al JFK, mentre nel Midwest la neve ha superato i 30 centimetri in diverse località.",
+          "fonte": "The Weather Channel",
+          "url": "https://weather.com/2026/12/24/storms/winter/liveblogs/winter-storm-updates-flooding-arabella"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Bolivia, salvati 26 minatori dopo due giorni sottoterra",
+          "testo": "Una piena improvvisa legata a El Niño aveva intrappolato i lavoratori in una miniera d'oro a Sorata. I sommozzatori militari li hanno raggiunti mercoledì sera; un minatore purtroppo è morto. Le piogge intense hanno causato vittime e sfollati anche in Paraguay, Perù e Brasile.",
+          "fonte": "The Irish Times",
+          "url": "https://www.irishtimes.com/world/americas/2026/12/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground/"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Australia, a Sydney il Natale più freddo e piovoso da anni",
+          "testo": "Una profonda depressione porta fresco e pioggia sulla costa orientale, con allerte meteo nel Nuovo Galles del Sud e massime sotto la media a Melbourne e Brisbane. Perth e Adelaide invece sono al sole e al caldo, e nell'entroterra di Onslow si attendono 46-47 gradi.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Salute globale",
+          "titolo": "Il Bhutan ha sconfitto la malaria",
+          "testo": "L'Organizzazione mondiale della sanità ha certificato il Paese himalayano come libero dalla malaria. Nel 1994 i casi erano quasi 40mila: la svolta è arrivata con la strategia nazionale del 2010 su prevenzione, diagnosi e cure.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Natura",
+          "titolo": "Marocco, nato il primo ara giacinto del Paese",
+          "testo": "Allo zoo di Aïn Sebaâ, a Casablanca, è nato Rio, pappagallo di una specie in pericolo e difficile da far riprodurre in cattività. Gli esperti sperano che entrambe le coppie del programma depongano di nuovo entro la primavera.",
+          "fonte": "Africanews",
+          "url": "https://www.africanews.com/2026/12/24/morocco-zoo-celebrates-first-ever-birth-of-endangered-hyacinth-macaw/"
+        },
+        {
+          "occhiello": "Natura",
+          "titolo": "In Canada i bisonti aiutano le api rare",
+          "testo": "Ricercatori dell'Università di Manitoba hanno trovato due specie di api rare in una riserva dove sono stati reintrodotti i bisonti, che con il loro pascolo creano habitat vari. Un esempio di come gli animali possano ricostruire ambienti di migliaia di anni fa.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Longevità",
+          "titolo": "Regno Unito, aspettativa di vita record",
+          "testo": "Secondo l'istituto di statistica britannico, nel triennio 2023-2025 l'aspettativa di vita alla nascita ha toccato 83,3 anni per le bambine e 79,4 per i bambini, i valori più alti mai registrati.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Stili di vita",
+          "titolo": "Per fare «tutto giusto» servirebbero fino a 22 ore al giorno",
+          "testo": "Epidemiologi brasiliani hanno calcolato che seguire alla lettera tutte le raccomandazioni (movimento, 7-9 ore di sonno, vita sociale e altro) richiederebbe da 10 a oltre 22 ore al giorno. Il messaggio pratico: meglio combinare le buone abitudini, come una passeggiata in compagnia, che inseguire la perfezione.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/22/dallattivita-fisica-al-sonno-servono-da-10-a-22-ore-al-giorno-per-una-vita-sana_e27801f9-82c3-4850-95f2-e449907ba081.html"
+        },
+        {
+          "occhiello": "Alimentazione",
+          "titolo": "Diete «su misura» basate sul Dna: poche basi scientifiche",
+          "testo": "Uno studio della Monash University ha esaminato 104 aziende in oltre 30 Paesi che vendono piani alimentari basati sul Dna: geni usati molto diversi e solo metà dichiara quali analizza. I ricercatori consigliano di parlarne prima con il medico o un dietista.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/24/study-questions-scientific-basis-of-dna-based-personalised-diet-plans"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Staffetta Roma-Padova per salvare le cellule dell'insulina",
+          "testo": "Una donna operata al Gemelli per un tumore al pancreas ha ricevuto le proprie insule pancreatiche, isolate in laboratorio a Padova e riportate a Roma dalla Polizia di Stato. È la prima volta che il Centro nazionale trapianti coordina un trasporto di questo tipo, con un forte calo del fabbisogno di insulina.",
+          "fonte": "Quotidiano Sanità",
+          "url": "https://www.quotidianosanita.it/scienza-e-farmaci/autotrapianto-di-insule-pancreatiche-per-la-prima-volta-il-cnt-coordina-una-staffetta-tra-roma-e-padova-ridotto-del-75-il-fabbisogno-di-insulina/"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Lusso",
+          "titolo": "Gucci, Armani e Valentino: in tre anni valgono meno",
+          "testo": "Un'analisi stima dal 2023 a oggi un calo di circa il 54% per Gucci e del 70% per Valentino, più contenuto per Armani. Tengono invece Loro Piana, il marchio più prezioso tra quelli analizzati, e Max Mara, unico grande gruppo indipendente a mantenere il proprio valore.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Lusso-italiano-in-3-anni-giu-le-valutazioni-di-gucci-armani-e-valentino-ma-altri-big-tengono,1898118.html"
+        },
+        {
+          "occhiello": "Borsa",
+          "titolo": "Kering ai minimi da dieci anni",
+          "testo": "Il titolo del gruppo di Gucci è sceso sotto i 150 euro, perdendo circa il 30% dalla trimestrale deludente di ottobre. Pesa anche la svalutazione da 1,2 miliardi della quota in Valentino; gli analisti vedono la ripresa di Gucci nel 2027.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Il-titolo-kering-ai-minimi-degli-ultimi-dieci-anni,1898094.html"
+        },
+        {
+          "occhiello": "Denim",
+          "titolo": "Pioneer Denim apre a Milano",
+          "testo": "Il colosso bengalese del jeans ha inaugurato il suo primo showroom permanente in via Poma, con un progetto d'archivio curato da Maurizio Donadi. L'azienda punta a superare il miliardo di dollari di fatturato nel 2026.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Pioneer-denim-apre-a-milano-e-lancia-archive-intelligence-con-maurizio-donadi,1898121.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Italia",
+          "titolo": "Un 2026 di transizione, con segnali incoraggianti",
+          "testo": "Il bilancio azzurro: agli Europei l'argento di Mauro Nespoli e il bronzo della squadra femminile, poi in Coppa del Mondo i podi di Borsani e Di Francesco nel misto ad Antalya e Madrid. Il compound ha deluso, ma Elisa Roner e Lorenzo Gubbini restano una coppia da tenere d'occhio verso Los Angeles 2028.",
+          "fonte": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/tiro-con-larco-segnali-interessanti-per-litalia-in-un-2026-di-transizione/"
+        },
+        {
+          "occhiello": "Internazionale",
+          "titolo": "Arco confermato ai Giochi del Commonwealth 2030",
+          "testo": "Nella newsletter di dicembre World Archery annuncia la conferma dell'arco nel programma di Amdavad 2030 e ricorda le nuove regole antidoping in vigore da gennaio, oltre ai criteri di qualificazione paralimpica per LA28.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202754/world-archery-newsletter-december-2026"
+        },
+        {
+          "occhiello": "Sviluppo",
+          "titolo": "Aperte le candidature ai programmi 2027 di World Archery",
+          "testo": "Le federazioni nazionali possono candidarsi ai programmi di formazione e di assistenza con materiali. Nel 2026 le attività di sviluppo hanno raggiunto 105 Paesi e oltre 1.400 beneficiari diretti.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202755/applications-open-world-archerys-2027-development-programmes"
+        }
+      ]
+    }
+  ],
+  "divano": "Oggi niente sveglia, niente fretta: solo il divano, una fetta di panettone accanto al tè e i pacchi da scartare (sì, anche quelli arrivati col corriere). Buon Natale, Elena!"
+}
