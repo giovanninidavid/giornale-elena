@@ -1,0 +1,276 @@
+{
+  "data": "2026-12-28",
+  "numero": 9,
+  "giorno": "Lunedì 28 dicembre 2026",
+  "frase": "Lunedì tra le feste: il calendario dice che si lavora, il divano dice di no. Il tè è in infusione, le fette biscottate sono in fila.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Lunedì 28",
+      "icona": "☁️",
+      "cielo": "In gran parte nuvoloso",
+      "min": 0,
+      "max": 5,
+      "note": "Il giorno più freddo della settimana, con temperature vicine allo zero al mattino. Asciutto."
+    },
+    "domani": {
+      "giorno": "Martedì 29",
+      "icona": "☀️",
+      "cielo": "Soleggiato",
+      "min": 1,
+      "max": 7,
+      "note": "Torna il sole con l'alta pressione; da mercoledì possibile peggioramento."
+    },
+    "consiglio": "Oggi sciarpa e guanti per la passeggiata attorno al lago, domani si può approfittare del sole. Al rientro, tè bollente e biscotti.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Torino",
+          "titolo": "Donna trovata morta in casa, il marito si consegna alla polizia",
+          "testo": "Una donna di 58 anni è stata trovata senza vita in un appartamento del quartiere Santa Rita. Il marito si è presentato spontaneamente alla polizia: gli investigatori indagano per femminicidio.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/femminicidio-a-torino-il-marito-si-consegna-alla-polizia_d6ceade5-fc8b-415d-925e-dcabffd97d45.html"
+        },
+        {
+          "occhiello": "Roma",
+          "titolo": "Morto Alessandro Falciai, ex presidente di Mps",
+          "testo": "L'ex presidente del Monte dei Paschi di Siena, 65 anni, è stato trovato morto nella sua auto in un box a Roma. Secondo le prime ricostruzioni riportate dai giornali, si sarebbe tolto la vita.",
+          "fonte": "Sky TG24 – rassegna stampa",
+          "url": "https://tg24.sky.it/cronaca/2026/12/27/prime-pagine-quotidiani-oggi-27-dicembre"
+        },
+        {
+          "occhiello": "Appennino",
+          "titolo": "Sorpresi dal buio in montagna, soccorsi due escursionisti in ipotermia",
+          "testo": "Un gruppo di giovani tra i 14 e i 21 anni è stato sorpreso dal buio durante un'escursione; in un altro intervento due escursionisti tedeschi sono stati soccorsi in ipotermia. Un promemoria utile: d'inverno il sole tramonta presto.",
+          "fonte": "Sky TG24 – rassegna stampa",
+          "url": "https://tg24.sky.it/cronaca/2026/12/27/prime-pagine-quotidiani-oggi-27-dicembre"
+        },
+        {
+          "occhiello": "Siena",
+          "titolo": "Lutto nel mondo del Palio per il fantino Jonatan Bartoletti",
+          "testo": "È morto Jonatan Bartoletti, fantino molto noto nelle piazze del Palio. La notizia è stata data in prima pagina dal Corriere della Sera, e le contrade senesi si stringono nel ricordo.",
+          "fonte": "Sky TG24 – rassegna stampa",
+          "url": "https://tg24.sky.it/cronaca/2026/12/27/prime-pagine-quotidiani-oggi-27-dicembre"
+        },
+        {
+          "occhiello": "Conti pubblici",
+          "titolo": "Investimenti su del 51,6% in cinque anni",
+          "testo": "Secondo un'analisi del Sole 24 Ore, negli ultimi cinque anni gli investimenti pubblici sono cresciuti di oltre la metà, mentre la spesa pubblica in termini reali è scesa dell'8,6%. Intanto la manovra è all'ultima settimana di esame.",
+          "fonte": "Sky TG24 – rassegna stampa",
+          "url": "https://tg24.sky.it/cronaca/2026/12/27/prime-pagine-quotidiani-oggi-27-dicembre"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Trento",
+          "titolo": "Palazzo Crivelli chiude per problemi strutturali",
+          "testo": "Lo storico palazzo di via Maier è inutilizzabile: i tecnici hanno rilevato piccoli spostamenti e criticità al tetto. Il Comune chiede alla Provincia, proprietaria, di intervenire e non esclude di restituire l'edificio; una riqualificazione completa costerebbe 10-20 milioni.",
+          "fonte": "il T Quotidiano",
+          "url": "https://www.iltquotidiano.it/articoli/palazzo-crivelli-chiude-per-problemi-strutturali-il-comune-chiede-interventi-alla-provincia-o-lo-restituira/"
+        },
+        {
+          "occhiello": "Trento Nord",
+          "titolo": "Accoltellamento di Natale, fermato il sospettato",
+          "testo": "L'uomo ritenuto responsabile dell'aggressione con il coltello del giorno di Natale si è presentato in Questura per chiedere indietro l'auto sequestrata dopo un inseguimento, ed è stato arrestato.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/accoltellamento-a-natale-arrestato-laggressore-si-e-presentato-in-questura-chiedendo-gli-venisse-restituita-lauto-sequestrata-ad-unaltra-persone-dopo-un-folle-inseguimento"
+        },
+        {
+          "occhiello": "Scuola",
+          "titolo": "Gli insegnanti trentini si mobilitano per scuola e famiglie",
+          "testo": "Docenti di tutta la provincia hanno lanciato una mobilitazione per chiedere una scuola di qualità e più attenzione alle famiglie, in vista delle prossime scelte sull'istruzione.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/societa/2026/scuola-trento-mobilitazione-insegnanti-istruzione-qualita"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Il Natale di chi non ha nulla, tra mense e panchine",
+          "testo": "Un racconto delle feste vissute da chi è senza casa in città: gli aiuti di mense e associazioni ci sono, ma secondo chi li riceve bastano per sopravvivere, non per ripartire.",
+          "fonte": "il T Quotidiano",
+          "url": "https://www.iltquotidiano.it/articoli/trento-il-natale-di-chi-non-ha-nulla-tra-mense-e-panchine-gli-aiuti-bastano-per-sopravvivere-non-per-ripartire/"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa · Serbia",
+          "titolo": "Si vota per il presidente, tra le esplosioni nelle fabbriche",
+          "testo": "La Serbia ha scelto il nuovo capo dello Stato dopo la svolta politica dell'autunno; favorito il professore Radomir Saičić, volto delle proteste studentesche. Sul voto pesano le esplosioni in alcune fabbriche, che Belgrado sospetta legate a Mosca.",
+          "fonte": "DW",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723"
+        },
+        {
+          "occhiello": "Asia · Bangladesh",
+          "titolo": "Sheikh Hasina rischia l'arresto se torna dall'India",
+          "testo": "Il governo di Dacca avverte che l'ex premier, in esilio in India, sarà arrestata se rientrerà nel Paese. Il suo partito sostiene che intende attraversare il confine lunedì.",
+          "fonte": "France 24",
+          "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government"
+        },
+        {
+          "occhiello": "Africa · Camerun",
+          "titolo": "Calca allo stadio prima di un concerto, almeno nove morti",
+          "testo": "A Yaoundé almeno nove donne sono morte nella ressa all'ingresso dello stadio dove era atteso il rapper francese Tiakola, che poi non si è esibito.",
+          "fonte": "France 24",
+          "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+        },
+        {
+          "occhiello": "Nord America · Stati Uniti",
+          "titolo": "Una tempesta sulla costa est complica i viaggi dopo Natale",
+          "testo": "Un nor'easter minaccia il rientro dalle feste: circa 62 milioni di persone sono sotto allerta per allagamenti, mentre a ovest un'altra perturbazione porta pioggia e neve.",
+          "fonte": "NBC News",
+          "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486"
+        },
+        {
+          "occhiello": "Sud America · Paraguay, Brasile, Ecuador",
+          "titolo": "Alluvioni legate a El Niño, famiglie evacuate",
+          "testo": "Le piogge intense collegate a El Niño hanno allagato diversi centri abitati in tre Paesi, costringendo molte famiglie a lasciare le case.",
+          "fonte": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/el-nino-floods-cause-destruction-across-paraguay-brazil-and-ecuador"
+        },
+        {
+          "occhiello": "Oceania · Australia",
+          "titolo": "Sydney-Hobart, Tribeca Loyal in testa",
+          "testo": "Nella classica regata d'altura iniziata a Santo Stefano, Tribeca Loyal guida con una decina di miglia di vantaggio su InfoTrack, nonostante qualche guaio all'attrezzatura.",
+          "fonte": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/26/sydney-to-hobart-yacht-race-tribeca-loyal-wild-thing-infotrack"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Salute globale",
+          "titolo": "Il Bhutan è ufficialmente libero dalla malaria",
+          "testo": "L'OMS ha certificato il Bhutan come Paese senza malaria: nel 1994 i casi erano quasi 40.000. Decisiva la strategia nazionale avviata nel 2010 su prevenzione, diagnosi e cure.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Natura",
+          "titolo": "In Brasile un rifugio per i giaguari più grande del Belgio",
+          "testo": "Una nuova area protetta nel Pantanal collega due parchi esistenti e, insieme a un parco boliviano, crea un corridoio di 8,6 milioni di acri che tiene unite le popolazioni di giaguari.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        },
+        {
+          "occhiello": "Acqua",
+          "titolo": "Acqua pulita e servizi igienici: 3,8 milioni di vite salvate",
+          "testo": "Secondo un rapporto dell'OMS, i progressi su acqua, servizi igienici e igiene hanno salvato 3,8 milioni di vite dal 2000, di cui circa 285.000 solo nel 2023.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        },
+        {
+          "occhiello": "India",
+          "titolo": "Si vive più a lungo e calano le morti materne",
+          "testo": "L'aspettativa di vita in India è salita da 69,3 a 72,5 anni in dieci anni e la mortalità materna è scesa da 129 a 81 ogni 100.000 nati vivi.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Cuore",
+          "titolo": "Fibrillazione atriale: l'esercizio regolare aiuta davvero",
+          "testo": "Uno studio clinico pubblicato sul BMJ indica che un programma di attività fisica strutturata, seguito per un anno, riduce in modo sostanziale gli episodi di aritmia. Una buona ragione per la passeggiata quotidiana.",
+          "fonte": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+        },
+        {
+          "occhiello": "Alimentazione",
+          "titolo": "Le fibre abbassano la pressione: ecco perché",
+          "testo": "Le fibre nutrono i batteri intestinali, che rendono l'intestino più acido; questo segnale spinge il sistema immunitario a frenare l'infiammazione che fa salire la pressione. Via libera a legumi, verdure e cereali integrali.",
+          "fonte": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+        },
+        {
+          "occhiello": "Prevenzione",
+          "titolo": "Un test delle feci individua il 90% dei tumori del colon",
+          "testo": "Analizzando con l'intelligenza artificiale le piccole differenze nei batteri intestinali, i ricercatori hanno riconosciuto nove casi di tumore colorettale su dieci. Non sostituisce ancora gli esami attuali, ma è una strada promettente.",
+          "fonte": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Lusso",
+          "titolo": "Valutazioni in calo per Gucci, Armani e Valentino",
+          "testo": "Tra il 2023 e il 2026 alcune storiche maison hanno perso tra il 10 e il 70% del loro valore, complice la frenata cinese. Tengono invece Prada, OTB, Zegna, Cucinelli e Max Mara.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Lusso-italiano-in-3-anni-giu-le-valutazioni-di-gucci-armani-e-valentino-ma-altri-big-tengono,1898118.html"
+        },
+        {
+          "occhiello": "Parigi",
+          "titolo": "Il Bhv chiude per sempre",
+          "testo": "Lo storico grande magazzino parigino ha abbassato le serrande il 27 dicembre dopo la liquidazione giudiziaria: non è arrivata un'offerta sufficiente a salvarlo.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Il-bhv-chiude-definitivamente-i-battenti-il-27-dicembre,1898444.html"
+        },
+        {
+          "occhiello": "Occhiali",
+          "titolo": "EssilorLuxottica compra la canadese New Look",
+          "testo": "Il gruppo rileva New Look, catena canadese di ottica con circa 500 negozi in Nord America e circa 380 milioni di ricavi nel 2025.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Essilux-rileva-la-canadese-new-look,1898445.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Coppa del Mondo Indoor",
+          "titolo": "Singapore, buon avvio per l'azzurro Nikolay Vinogradov",
+          "testo": "Nella tappa di Singapore della Coppa del Mondo indoor l'italiano Nikolay Vinogradov è partito con il piede giusto, in un circuito che accompagna gli arcieri per tutto l'inverno.",
+          "fonte": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/tiro-con-larco-inizia-bene-lavventura-dellazzurro-nikolay-vinogradov-nella-coppa-del-mondo-indoor-a-singapore/amp/"
+        },
+        {
+          "occhiello": "Coppa del Mondo Indoor",
+          "titolo": "A Rio festa brasiliana con Dalmeida e Dos Santos",
+          "testo": "Nella tappa di Rio de Janeiro hanno vinto i padroni di casa Marcus Dalmeida e Ane Marcelle Dos Santos nell'arco olimpico; nel compound successi per il danese Fullerton e la colombiana Usquiano.",
+          "fonte": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/tiro-con-larco-i-vincitori-della-coppa-del-mondo-indoor-da-rio-de-janeiro/"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Campionati asiatici giovanili, l'India vola con le squadre",
+          "testo": "Le gare a squadre hanno permesso all'India di superare Taipei nel medagliere dei Campionati asiatici giovanili 2026.",
+          "fonte": "World Archery",
+          "url": "https://worldarchery.sport/news/202757/team-events-lift-india-past-chinese-taipei-2026-asian-youth-archery-championships"
+        }
+      ]
+    }
+  ],
+  "divano": "Lunedì, ma di quelli finti: nessuno ha davvero fretta. Una tazza di tè, due fette biscottate con la Nutella e il divano che tiene il posto caldo. Se suona il corriere, è solo il ritardatario di Natale. Buon inizio settimana, Elena!"
+}
