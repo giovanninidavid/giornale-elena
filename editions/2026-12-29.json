@@ -1,0 +1,276 @@
+{
+  "data": "2026-12-29",
+  "numero": 10,
+  "giorno": "Martedì 29 dicembre 2026",
+  "frase": "Numero 10, cifra tonda! Il giornale festeggia, il divano pure: tè caldo in tazza e biscotti in prima fila.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Martedì 29",
+      "icona": "☀️",
+      "cielo": "Soleggiato, sereno in serata",
+      "min": 2,
+      "max": 7,
+      "note": "Vento debole, massima verso le 14. Il sole tramonta alle 16:37."
+    },
+    "domani": {
+      "giorno": "Mercoledì 30",
+      "icona": "☁️",
+      "cielo": "In gran parte nuvoloso",
+      "min": 0,
+      "max": 4,
+      "note": "Più freddo e grigio; per giovedì 31 è attesa qualche pioggia debole al mattino."
+    },
+    "consiglio": "Oggi è la giornata giusta per una passeggiata al sole attorno al lago: meglio prima delle 16, poi fa buio presto. Al rientro tè bollente e fette biscottate con la Nutella.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Giustizia",
+          "titolo": "Attentato a Ranucci, giudizio immediato per la banda",
+          "testo": "Il gip ha accolto la richiesta della Procura di Roma: i quattro accusati dell'attentato al giornalista Sigfrido Ranucci andranno direttamente a processo. La prima udienza è fissata il 16 febbraio al tribunale di Velletri.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/attentato-a-ranucci-giudizio-immediato-per-i-quattro-componenti-della-banda-y23wi2ga"
+        },
+        {
+          "occhiello": "Milano",
+          "titolo": "Donna trovata morta in un b&b, fermato l'uomo che era con lei",
+          "testo": "Il corpo della donna presentava segni di percosse; l'uomo che era con lei ha fornito versioni contraddittorie ed è stato fermato con l'accusa di omicidio.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/donna-trovata-morta-in-un-b-and-b-a-milano-fermato-per-omicidio-luomo-che-era-con-lei-u2sy4ky3"
+        },
+        {
+          "occhiello": "Umbria",
+          "titolo": "Anziana e badante trovate senza vita a Castiglione del Lago",
+          "testo": "Due donne, un'anziana e la sua badante, sono state trovate morte in casa nel Perugino. Gli investigatori non escludono l'ipotesi di un omicidio-suicidio.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/anziana-e-badante-trovate-senza-vita-indagini-in-corso-e4aokpom"
+        },
+        {
+          "occhiello": "Commercio",
+          "titolo": "Gli imprenditori contro i pre-saldi",
+          "testo": "A pochi giorni dai saldi invernali, diverse associazioni di commercianti chiedono di fermare gli sconti anticipati: secondo loro creano un mercato scorretto da circa 500 milioni di euro.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/imprenditori-contro-i-pre-saldi-mercato-scorretto-da-500-milioni-siano-fermati-tqyiuche"
+        },
+        {
+          "occhiello": "Roma",
+          "titolo": "Una commissione sulla sicurezza dei monopattini",
+          "testo": "La Capitale ha istituito una commissione che dovrà consegnare entro 90 giorni un rapporto sui rischi dei monopattini elettrici; tra le ipotesi c'è anche lo stop allo sharing.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/a-roma-nasce-una-commissione-sulla-sicurezza-dei-monopattini-ck6mlb46"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Trento",
+          "titolo": "Cent'anni per Bruno Dallabona, storico vigile urbano",
+          "testo": "Festa per Bruno Dallabona, che ha compiuto cento anni: per trent'anni, dal 1952 al 1981, è stato vigile urbano in città. Auguri anche dal Quotidiano dal Divano!",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/bruno-dallabona-cento-anni-vigile-urbano-trento"
+        },
+        {
+          "occhiello": "Musei",
+          "titolo": "Mart, la Fp Cgil denuncia personale sottoinquadrato",
+          "testo": "Secondo il sindacato quasi tutti i dipendenti del museo svolgono mansioni da funzionario con lo stipendio da assistente. Il Mart respinge le accuse e ricorda che le assunzioni dei musei provinciali spettano alla Provincia.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/mart-dipendenti-sottoinquadrati-e-sottopagati-la-denuncia-della-fp-cgil-concorsi-per-assistenti-ma-mansioni-da-funzionario-per-limitare-i-costi"
+        },
+        {
+          "occhiello": "Montagna",
+          "titolo": "Tornare indietro non è debolezza",
+          "testo": "Dopo i tanti interventi di soccorso in quota di questi giorni, un invito alla prudenza: molti salvataggi si potevano evitare con una preparazione migliore. La montagna non scappa, e rinunciare può salvare la vita.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/tornare-a-casa-non-e-segno-di-debolezza-la-montagna-non-scappa-fare-un-passo-indietro-puo-salvare-la-vita-tanti-salvataggi-in-quota-potevano-essere-evitati"
+        },
+        {
+          "occhiello": "Piné",
+          "titolo": "Auto forzata al lago delle Piazze, spariti due borsoni da snowboard",
+          "testo": "Nella notte tra il 25 e il 26 dicembre qualcuno ha rotto con un sasso il finestrino di un'auto parcheggiata al lago delle Piazze e ha portato via l'attrezzatura da snowboard. Il proprietario chiede segnalazioni, anche anonime, sui social.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/pergine/auto-forzata-al-lago-delle-piazze-rubati-due-borsoni-con-lattrezzatura-da-snowboard-i8razvza"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Droga nel sottoscala, arrestato un 35enne",
+          "testo": "I carabinieri hanno sorpreso un uomo mentre recuperava la cocaina nascosta in un sottoscala: aveva con sé 15 dosi ed è stato arrestato.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/va-nel-sottoscala-a-recuperare-la-cocaina-ma-viene-sorpreso-dai-carabinieri-nei-guai-un-35enne-arrestato"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa · Serbia",
+          "titolo": "Il debuttante Saičić rivendica la vittoria alle presidenziali",
+          "testo": "Secondo gli exit poll, il candidato emergente Saičić ha vinto le elezioni presidenziali serbe e ha già dichiarato la vittoria. Si attendono i risultati ufficiali.",
+          "fonte": "Everything Briefing",
+          "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+        },
+        {
+          "occhiello": "Asia · Cina",
+          "titolo": "Torna a casa un testo antico di 2.300 anni",
+          "testo": "La Cina ha recuperato dagli Stati Uniti l'ultimo volume di un testo classico vecchio di circa 2.300 anni, ricomponendo così l'opera.",
+          "fonte": "Everything Briefing",
+          "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+        },
+        {
+          "occhiello": "Africa · Sudan",
+          "titolo": "Khartoum dichiara l'Etiopia «Stato aggressore»",
+          "testo": "Dopo i combattimenti iniziati il 25 dicembre a Gallabat, al confine, il Sudan accusa l'Etiopia di aggressione; Addis Abeba nega ogni coinvolgimento. Secondo l'OIM quasi 5.000 persone sono fuggite dalla zona in un solo giorno.",
+          "fonte": "The Rio Times",
+          "url": "https://www.riotimesonline.com/africa-intelligence-brief-monday-december-28-2026/"
+        },
+        {
+          "occhiello": "Nord America · Stati Uniti",
+          "titolo": "Raid americano su L'Avana",
+          "testo": "Il presidente Trump ha annunciato un «attacco di precisione» contro strutture all'Avana che, a suo dire, producevano droni e missili, minacciando un'azione più forte in caso di mosse offensive di Cuba. Il Sudafrica ha chiesto una sessione speciale dell'Assemblea generale Onu.",
+          "fonte": "Everything Briefing",
+          "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+        },
+        {
+          "occhiello": "Sud America · Brasile",
+          "titolo": "Incendio in una casa di riposo, 14 vittime",
+          "testo": "Un incendio scoppiato in una residenza per anziani in Brasile ha causato la morte di 14 persone, secondo le autorità.",
+          "fonte": "Everything Briefing",
+          "url": "https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Istruzione",
+          "titolo": "Nove adulti su dieci sanno leggere e scrivere",
+          "testo": "Nel 1820 sapeva leggere e scrivere circa un adulto su dieci; oggi sono quasi nove su dieci, e gran parte del progresso è arrivata negli ultimi 70 anni.",
+          "fonte": "Our World in Data",
+          "url": "https://ourworldindata.org/data-insights/two-centuries-ago-only-1-in-10-adults-could-read-today-its-almost-9-in-10"
+        },
+        {
+          "occhiello": "Ambiente",
+          "titolo": "Emissioni da incendi al minimo da 24 anni",
+          "testo": "Secondo Copernicus, nel 2026 le emissioni di carbonio dovute agli incendi nel mondo sono scese al livello più basso da 24 anni, soprattutto grazie a meno roghi stagionali in Africa.",
+          "fonte": "Nature World News",
+          "url": "https://www.natureworldnews.com/articles/74569/20261216/global-fire-emissions-fell-24-year-low-2026-copernicus-says-even-indonesias-fires-surged.htm"
+        },
+        {
+          "occhiello": "Animali",
+          "titolo": "Operazione Thunder, salvati oltre 60.000 esemplari",
+          "testo": "Interpol e Organizzazione mondiale delle dogane hanno sequestrato in un mese più di 60.000 animali e piante protetti in 139 Paesi, colpendo il traffico illegale di specie selvatiche.",
+          "fonte": "Mongabay",
+          "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/"
+        },
+        {
+          "occhiello": "Stati Uniti",
+          "titolo": "Un Babbo Natale che parla la lingua dei segni",
+          "testo": "A Frederick, nel Maryland, un Babbo Natale sordo ha chiacchierato in lingua dei segni con i bambini del centro per la comunità sorda: per molti è stata la prima vera conversazione con Santa Claus.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Influenze d'inverno",
+          "titolo": "Covid in risalita, ricoveri +10%",
+          "testo": "I medici internisti segnalano un aumento dei casi di Covid e dei ricoveri, cresciuti del 10%. Nei giorni delle feste, con tante riunioni in casa, valgono le solite attenzioni: arieggiare le stanze e restare a casa se si hanno sintomi.",
+          "fonte": "L'Unione Sarda",
+          "url": "https://www.unionesarda.it/news/italia/aumentano-i-casi-di-covid-ricoveri-in-crescita-del-10-mybhuwae"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Vaccino a mRNA contro il cancro, risultati anche sulla vescica",
+          "testo": "I primi dati di fase 3 suggeriscono che il vaccino a mRNA personalizzato di Merck e Moderna funziona anche contro una forma di tumore della vescica, dopo i risultati sul melanoma.",
+          "fonte": "STAT",
+          "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+        },
+        {
+          "occhiello": "Prevenzione",
+          "titolo": "Un distributore gratuito di Narcan usato migliaia di volte",
+          "testo": "A Oxford, nel Mississippi, un distributore automatico gratuito di naloxone e test per il fentanyl ha erogato oltre 3.300 articoli in sei mesi, di cui 1.775 dosi di Narcan, il farmaco che può salvare da un'overdose.",
+          "fonte": "Mississippi Free Press",
+          "url": "https://www.mississippifreepress.org/in-just-6-months-oxfords-free-narcan-vending-machine-has-been-used-thousands-of-times/"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Lusso",
+          "titolo": "Gli Arnault vogliono tutta Christian Dior",
+          "testo": "La famiglia Arnault offrirà 426 euro per azione per le quote di Christian Dior che ancora non possiede, semplificando il controllo su LVMH.",
+          "fonte": "FashionNetwork",
+          "url": "https://ww.fashionnetwork.com/news/Arnault-family-to-offer-426-per-share-for-remaining-christian-dior-stake,1898246.html"
+        },
+        {
+          "occhiello": "Tecnologia",
+          "titolo": "Occhiali smart di Meta, stop alle vendite in Olanda",
+          "testo": "Un tribunale olandese ha stabilito che gli occhiali intelligenti di Meta rappresentano un rischio inaccettabile per la privacy perché permettono di filmare di nascosto. Meta farà ricorso.",
+          "fonte": "FashionNetwork",
+          "url": "https://ww.fashionnetwork.com/news/Dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands-meta-to-appeal,1898303.html"
+        },
+        {
+          "occhiello": "Made in Italy",
+          "titolo": "Aeffe, confermata l'offerta di Oxy Capital",
+          "testo": "Oxy Capital ha confermato l'offerta per il gruppo Aeffe, mentre Invitalia non comprerà Pollini. Il tribunale di Bologna ha rinviato al 16 febbraio 2027 l'udienza sul piano di risanamento.",
+          "fonte": "FashionNetwork",
+          "url": "https://ww.fashionnetwork.com/news/Aeffe-oxy-capital-confirms-bid-invitalia-will-not-buy-pollini,1897792.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Italia",
+          "titolo": "Il 2026 azzurro: un anno di transizione, ma con segnali buoni",
+          "testo": "Bilancio di OA Sport: Europei deludenti (argento di Nespoli e bronzo delle ragazze), meglio in Coppa del Mondo con i podi nel mixed di Borsani e Di Francesco ad Antalya e Madrid. Nel compound si punta su Roner e Gubbini verso Los Angeles 2028.",
+          "fonte": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/tiro-con-larco-segnali-interessanti-per-litalia-in-un-2026-di-transizione/"
+        },
+        {
+          "occhiello": "Olimpiadi",
+          "titolo": "L'arco raccomandato per Brisbane 2032",
+          "testo": "World Archery annuncia che il tiro con l'arco è stato raccomandato per il programma olimpico dei Giochi di Brisbane 2032.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202751/archery-recommended-inclusion-brisbane-2032-olympic-programme"
+        },
+        {
+          "occhiello": "Commonwealth",
+          "titolo": "L'arco torna ai Giochi del Commonwealth 2030",
+          "testo": "Confermato il tiro con l'arco ai Commonwealth Games 2030 di Amdavad (Ahmedabad), in India.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202749/archery-confirmed-amdavad-2030-commonwealth-games"
+        }
+      ]
+    }
+  ],
+  "divano": "Martedì di sole sull'altopiano: il divano oggi ti concede un permesso premio per una passeggiata al lago. Poi si torna a casa, tè, biscotti e coperta. E se il corriere suona ancora, fai finta di niente: sono i regali che hai fatto a te stessa. Buona giornata, Elena!"
+}
