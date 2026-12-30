@@ -1,0 +1,283 @@
+{
+  "data": "2026-12-30",
+  "numero": 11,
+  "giorno": "Mercoledì 30 dicembre 2026",
+  "frase": "Penultimo giorno dell'anno: il divano è in modalità bilancio, tu pensa solo a quante fette biscottate con la Nutella ti meriti per il 2026.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Mercoledì 30",
+      "icona": "☁️",
+      "cielo": "In gran parte nuvoloso, precipitazioni in arrivo da sud in serata",
+      "min": 0,
+      "max": 4,
+      "note": "Giornata grigia; le prime piogge sul Trentino sono attese verso sera."
+    },
+    "domani": {
+      "giorno": "Giovedì 31",
+      "icona": "🌧️",
+      "cielo": "Nuvoloso, pioggia al mattino e schiarite verso mezzanotte",
+      "min": -3,
+      "max": 2,
+      "note": "Neve oltre i 1300-1400 metri nel Trentino centro-meridionale, piogge sparse nel pomeriggio."
+    },
+    "consiglio": "Oggi ombrello a portata di mano per la sera; per il cenone di San Silvestro scarpe che non temano le pozzanghere. Le temperature sono quelle indicate da meteo.it, i dettagli su pioggia e neve vengono dalle previsioni pubblicate da il Dolomiti.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Politica",
+          "titolo": "La manovra è legge",
+          "testo": "Il Senato ha dato il via libera definitivo alla legge di bilancio 2027: fiducia con 112 sì, poi voto finale con 107 favorevoli e 60 contrari. Vale oltre 26 miliardi e contiene, tra l'altro, un taglio dell'Irpef per il ceto medio, «Quota 64» per le pensioni e incentivi alle imprese. Meloni parla di manovra «responsabile», le opposizioni criticano l'effetto sul costo della vita.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html"
+        },
+        {
+          "occhiello": "Capodanno",
+          "titolo": "Botti illegali, raffica di sequestri",
+          "testo": "In vista di San Silvestro si moltiplicano i controlli: a Matera la Guardia di Finanza ha sequestrato circa 16 quintali di fuochi d'artificio, nel Foggiano oltre 171mila pezzi con più di 50 chili di esplosivo. Si registrano già i primi feriti, due ragazzini di 13 anni.",
+          "fonte": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/video/2026/12/29/botti-illegali-controlli-sequestri-1150345"
+        },
+        {
+          "occhiello": "Milano",
+          "titolo": "Torna il concerto di Capodanno in piazza Duomo",
+          "testo": "Dopo sette anni di assenza, Milano ritrova il concerto di fine anno nella piazza simbolo della città.",
+          "fonte": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/video/2026/12/29/milano-dopo-7-anni-torna-concerto-capodanno-in-piazza-duomo-1150351"
+        },
+        {
+          "occhiello": "Torino",
+          "titolo": "In piazza per Cuba",
+          "testo": "Alcune centinaia di persone hanno manifestato a Torino dopo l'attacco statunitense a Cuba, chiedendo al governo italiano di condannarlo.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/in-centinaia-a-torino-in-piazza-per-cuba-governo-italiano-condanni-attacco_a8acd60f-daee-442a-8a60-707d7d832103.html"
+        },
+        {
+          "occhiello": "Pisa",
+          "titolo": "Si lancia col paracadute dalla Torre",
+          "testo": "Un uomo non identificato si è buttato dal settimo anello della Torre pendente con un piccolo paracadute, è atterrato illeso e si è allontanato prima dell'arrivo della polizia. Il salto, filmato e pubblicato su YouTube, è ora oggetto di indagine.",
+          "fonte": "Sky TG24",
+          "url": "https://tg24.sky.it/cronaca/video/2026/12/29/torre-pisa-base-jumper-lancio-paracadute-1150321"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Trento",
+          "titolo": "Capodanno in piazza Duomo, scatta l'ordinanza",
+          "testo": "Il sindaco Ianeselli ha firmato l'ordinanza per la notte di San Silvestro: vietati vetro, lattine e petardi in piazza Duomo, dove l'accesso è consentito a un massimo di 5mila persone.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/capodanno-a-trento-scatta-lordinanza-vietati-bicchieri-in-vetro-lattine-e-petardi-in-piazza-duomo-laccesso-consentito-ad-un-massimo-di-5mila-persone"
+        },
+        {
+          "occhiello": "Caldonazzo",
+          "titolo": "In videochiamata al volante di un'autocisterna",
+          "testo": "Lunedì in tarda mattinata la Polizia locale di Pergine Alta Valsugana ha fermato sulla SP 1 a Caldonazzo un'autocisterna il cui autista stava facendo una videochiamata con lo smartphone mentre guidava. Per lui controllo dei documenti e multa.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/follia-sulla-provinciale-e-in-videochiamata-mentre-e-alla-guida-di-unautocisterna-guidatore-fermato-e-sanzionato"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Conigli del cimitero, torna la polemica",
+          "testo": "Dopo le catture di ottobre, che avevano trasferito 12 dei 30 conigli censiti, l'assessore provinciale Failoni ha rilanciato l'abbattimento di quelli rimasti, anche alle Albere. La Lav si oppone: sono innocui, vivono lì da decenni, e l'associazione si dice pronta a collaborare per catture e ricollocamenti.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/polemica-conigli-cimitero"
+        },
+        {
+          "occhiello": "Economia",
+          "titolo": "Dolomiti Energia compra un parco eolico in Basilicata",
+          "testo": "Il gruppo trentino ha acquistato un impianto eolico già in funzione in provincia di Potenza, da 39 megawatt, per un valore di circa 87 milioni. Segue l'acquisto di un altro parco vicino a Messina ed è un passo del piano strategico al 2030.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/dolomiti-energia-nuovo-investimento-nelleolico-acquistato-un-impianto-da-875-milioni-in-basilicata"
+        },
+        {
+          "occhiello": "Meteo",
+          "titolo": "Pioggia e neve per l'ultimo dell'anno",
+          "testo": "Le precipitazioni arrivano da sud nella serata di oggi. Domani notte e mattina pioggia, con neve oltre i 1300-1400 metri nel Trentino centro-meridionale e 10-25 centimetri sopra i 1500; verso mezzanotte prevalgono le schiarite.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/meteo-pioggia-e-neve-per-lultimo-dellanno-ecco-quando-e-dove-si-registreranno-le-precipitazioni"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Spagna, Feijóo incaricato di formare il governo",
+          "testo": "Il re Felipe VI ha affidato al leader conservatore Alberto Núñez Feijóo il compito di provare a formare il nuovo governo spagnolo.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/29/spains-king-felipe-vi-asks-conservative-leader-feijoo-to-form-government"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Taipei in allarme per le parole di Trump",
+          "testo": "A Taiwan cresce la preoccupazione dopo che il presidente americano ha descritto l'isola come parte della Cina.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Tempesta in Mozambico",
+          "testo": "Una tempesta ha colpito il distretto di Massingir, nella provincia di Gaza: due pescatori sono morti quando la loro barca si è ribaltata nel bacino della diga, e 550 abitazioni, quasi tutte precarie, sono state danneggiate insieme ad alcuni edifici pubblici.",
+          "fonte": "AllAfrica",
+          "url": "https://allafrica.com/stories/202612290075.html"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "I democratici promettono di frenare Trump su Cuba",
+          "testo": "Dopo gli attacchi statunitensi all'Avana, i democratici annunciano che cercheranno di porre limiti al presidente quando, a gennaio, avranno il controllo del Congresso.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Il raid su Cuba divide l'America Latina",
+          "testo": "Argentina e Colombia hanno appoggiato l'attacco aereo statunitense sull'Avana, mentre Brasile e Messico lo hanno condannato come violazione del diritto internazionale. Il Cile chiede dialogo, il Perù non condanna.",
+          "fonte": "MercoPress",
+          "url": "https://en.mercopress.com/2026/12/29/cuba-strike-argentina-and-colombia-back-it-brazil-and-mexico-condemn-it"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Troppo caldo, Perth sposta la sua corsa di Capodanno",
+          "testo": "La Perth Cup, in programma a Capodanno, è stata rinviata a domenica per le previsioni di caldo estremo, oltre i 38 gradi. Gli organizzatori dicono che è la prima volta in tempi recenti che la data cambia per il meteo, per proteggere cavalli, fantini e pubblico.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/perth-local-news-briefing/107544592"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Stati Uniti",
+          "titolo": "Un sogno di bambino diventa una sala giochi",
+          "testo": "A New Orleans è nato «Walker's Imaginarium», uno spazio di gioco per i piccoli pazienti di un ospedale pediatrico, con musica, una finta parata di Mardi Gras e angoli tranquilli. Era il desiderio di Walker Beery, scomparso a nove anni per un tumore al cervello.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        },
+        {
+          "occhiello": "Texas",
+          "titolo": "I vicini asfaltano la strada per lo scuolabus",
+          "testo": "Danielle Tyler, in sedia a rotelle elettrica, non riusciva a raggiungere in sicurezza la fermata dello scuolabus dei figli per via di buche e crepe. Due vicini hanno speso circa 20mila dollari per asfaltare la strada.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        },
+        {
+          "occhiello": "Amicizia",
+          "titolo": "L'Algeria ringrazia una cittadina del Kansas",
+          "testo": "La nazionale algerina aveva scelto Lawrence, in Kansas, come base per i Mondiali 2026. Ora il governo di Algeri ha invitato, a proprie spese, 38 abitanti della città a visitare il Paese e a vedere giocare la squadra in casa.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        },
+        {
+          "occhiello": "Vaticano",
+          "titolo": "Un cucciolo per Papa Leone",
+          "testo": "In Vaticano è arrivato Max, un cucciolo di Chow Chow accolto da Papa Leone.",
+          "fonte": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Casa",
+          "titolo": "L'aria di casa conta: occhio al fumo dei fornelli",
+          "testo": "Un rapporto ricorda che il fumo di cottura e gli inquinanti domestici possono aumentare il rischio di tumore al polmone anche in chi non ha mai fumato. Consigli pratici: cappa accesa, arieggiare spesso, niente fumo al chiuso e manutenzione regolare di stufe e camini.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/29/report-warns-hidden-indoor-air-pollution-and-cooking-smoke-raise-lung-cancer-risk"
+        },
+        {
+          "occhiello": "Tecnologia",
+          "titolo": "Le novità della salute hi-tech del 2026",
+          "testo": "Dallo specchio che stima i parametri di salute con un selfie di 30 secondi alla bilancia che misura decine di biomarcatori, fino a impianti cerebrali per chi ha perso la parola e robot chirurgici già usati a Milano: molte di queste tecnologie sono però ancora in sperimentazione.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/from-longevity-mirrors-to-robotic-surgeons-the-new-tech-changing-healthcare-in-2026"
+        },
+        {
+          "occhiello": "Benessere digitale",
+          "titolo": "Grecia, social vietati agli under 15",
+          "testo": "Da gennaio 2027 la Grecia applicherà il divieto di usare i social media per i ragazzi sotto i 15 anni.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Parigi",
+          "titolo": "Il Bhv chiude per sempre",
+          "testo": "Lo storico grande magazzino parigino Bhv ha abbassato definitivamente le saracinesche il 27 dicembre.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Il-bhv-ha-chiuso-definitivamente-i-battenti-il-27-dicembre,1898444.html"
+        },
+        {
+          "occhiello": "Occhiali",
+          "titolo": "EssilorLuxottica rileva la canadese New Look",
+          "testo": "Il gruppo italo-francese degli occhiali ha acquisito la catena canadese New Look.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Essilux-rileva-la-canadese-new-look,1898445.html"
+        },
+        {
+          "occhiello": "Serie tv",
+          "titolo": "La Francia ringrazia «Emily in Paris»",
+          "testo": "Il governo francese ha ringraziato la serie per i 36 milioni di euro spesi in produzione nel Paese: tra tailleur colorati e baschi, Parigi incassa.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/29/french-government-thanks-emily-in-paris-for-36-million-in-production-spending"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Piemonte",
+          "titolo": "Arco storico, Andolina campione regionale",
+          "testo": "Nel Torneo Gianduja, circuito regionale di tiro con l'arco storico in sette tappe, la Compagnia Artiglio del drago di Alba ha confermato i risultati dell'anno scorso: alla finale di Robilante Giovanni Andolina ha vinto per la prima volta il titolo maschile, Sabrina Bertuol è di nuovo seconda tra le donne.",
+          "fonte": "Gazzetta d'Alba",
+          "url": "https://www.gazzettadalba.it/2026/12/tiro-con-larco-andolina-e-campione-regionale-tra-gli-uomini-bertoul-seconda-nel-femminile/"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "L'India vince il medagliere giovanile asiatico",
+          "testo": "Ai Campionati asiatici giovanili di Sharjah, negli Emirati, l'India ha chiuso in testa con 19 medaglie, una in più di Taipei cinese, grazie a sei titoli a squadre su dodici.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202757/team-events-lift-india-past-chinese-taipei-2026-asian-youth-archery-championships"
+        },
+        {
+          "occhiello": "Sviluppo",
+          "titolo": "Aperte le candidature per i programmi 2027",
+          "testo": "World Archery ha aperto le candidature per i programmi di formazione e di aiuto con le attrezzature destinati alle federazioni. Nel 2026 queste attività hanno raggiunto 105 paesi e oltre 1.400 beneficiari diretti.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202755/applications-open-world-archerys-2027-development-programmes"
+        }
+      ]
+    }
+  ],
+  "divano": "Ultimo mercoledì dell'anno: fuori arriva la pioggia, dentro c'è tutto quello che serve, tè bollente, biscotti e coperta. Se il corriere suona anche oggi, considera quei pacchi un regalo d'anticipo per il 2027. Buona giornata, Elena!"
+}
