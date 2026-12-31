@@ -1,0 +1,283 @@
+{
+  "data": "2026-12-31",
+  "numero": 12,
+  "giorno": "Giovedì 31 dicembre 2026",
+  "frase": "Ultimo numero del 2026: il divano ha già prenotato il posto migliore per il conto alla rovescia, tu porta il tè e i biscotti.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Giovedì 31",
+      "icona": "🌧️",
+      "cielo": "Nuvoloso con pioggia debole al mattino, asciutto ma coperto dal pomeriggio",
+      "min": 3,
+      "max": 5,
+      "note": "Pioggia leggera fino a mezzogiorno, poi stop; raffiche da nord in serata e verso mezzanotte si scende intorno a 1 °C."
+    },
+    "domani": {
+      "giorno": "Venerdì 1",
+      "icona": "☀️",
+      "cielo": "Sereno o poco nuvoloso per tutta la giornata",
+      "min": -3,
+      "max": 6,
+      "note": "Il 2027 parte col sole: gelo all'alba, vento da est più deciso in serata."
+    },
+    "consiglio": "Stamattina ombrello, stanotte sciarpa per il brindisi; domattina occhio al ghiaccio. Per il cenone le previsioni di l'Adige promettono schiarite e qualche stella a mezzanotte.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Arce",
+          "titolo": "Caso Mollicone, la morte del brigadiere Tuzi diventa un'indagine per omicidio",
+          "testo": "La Procura di Cassino ha aperto un nuovo fascicolo che tratta come omicidio, e non più come suicidio, la morte del carabiniere Santino Tuzi, avvenuta nel 2008. La svolta arriva dopo la denuncia della figlia Maria e una perizia balistica di parte secondo cui il colpo non sarebbe stato autoinflitto. Tuzi era il testimone che aveva raccontato di aver visto Serena Mollicone entrare nella caserma di Arce nel 2001, salvo poi ritrattare.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/caso-mollicone-per-la-morte-del-brigadiere-si-indaga-per-omicidio_78dde5a0-ce61-4dd9-b4cd-dce601c116f7.html"
+        },
+        {
+          "occhiello": "Bologna",
+          "titolo": "Giovane trovata morta in via San Vitale, si indaga per omicidio",
+          "testo": "Sarebbe una ragazza brasiliana di 22 anni, di cui il padre aveva denunciato la scomparsa il giorno di Natale, la giovane trovata senza vita in un appartamento in centro a Bologna. La polizia indaga per omicidio e la Procura ha disposto l'autopsia. Secondo l'avvocata della famiglia, i genitori credevano che lavorasse come babysitter a Roma.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/giovane-uccisa-a-bologna-oggi-riconoscimento-e-incarico-per-autopsia_05b6a238-7cfc-4d1b-93d0-c466c0c3afc8.html"
+        },
+        {
+          "occhiello": "Crans-Montana",
+          "titolo": "Un anno dopo il rogo, vigilia di commemorazione",
+          "testo": "A un anno dall'incendio del bar Le Constellation, che la notte di Capodanno uccise 41 persone tra cui diversi giovani italiani, il Comune ha coperto con un telo bianco il memoriale spontaneo. Domani mattina alle 10 il Canton Vallese terrà una cerimonia ufficiale per ricordare le vittime e ringraziare soccorritori e medici.",
+          "fonte": "ANSA / Swissinfo",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/crans-montana-il-comune-copre-il-memoriale-con-un-telo-bianco_a8ac63c0-895c-411e-ae98-4982f4a6351e.html"
+        },
+        {
+          "occhiello": "Ischia",
+          "titolo": "Ricostruzione in ritardo, 520 milioni per i prossimi tre anni",
+          "testo": "Sull'isola colpita dal terremoto del 2017 e dalla frana di Casamicciola del 2022 la ricostruzione procede a rilento. Per il prossimo triennio sono previsti 520 milioni di euro.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/ritardi-nella-ricostruzione-a-ischia-520-milioni-per-il-prossimo-triennio_da4ccbbd-1fcf-4da2-9f4f-978f4b423dc6.html"
+        },
+        {
+          "occhiello": "Automobilisti",
+          "titolo": "Bollo auto, Regioni in ordine sparso sulle esenzioni",
+          "testo": "Il Codacons denuncia confusione sull'esenzione dal bollo auto: ogni Regione si muove a modo suo, e per chi guida orientarsi non è semplice.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/30/codacons-e-caos-sullesenzione-del-bollo-auto_83597b75-1a06-422b-8875-f2f8a3de7380.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Piné",
+          "titolo": "Auto forzata al lago delle Piazze, spariti i borsoni da snowboard",
+          "testo": "Nella notte tra Natale e Santo Stefano qualcuno ha rotto il finestrino di un'auto nel parcheggio del lago delle Piazze e ha portato via due borsoni con scarponi, casco, una videocamera e abbigliamento da snowboard. Sono state avvisate le forze dell'ordine e verranno visionate le telecamere; il proprietario chiede a chi sa qualcosa di farsi avanti, anche in forma anonima.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/pergine/auto-forzata-al-lago-delle-piazze-rubati-due-borsoni-con-lattrezzatura-da-snowboard-i8razvza"
+        },
+        {
+          "occhiello": "Monte Calisio",
+          "titolo": "Morte del rocciatore John Floriani, tutti assolti",
+          "testo": "Si è chiuso con l'assoluzione di tutti gli imputati, compreso il direttore tecnico, il processo per la morte di John Floriani, il rocciatore di 26 anni precipitato durante i lavori di disgaggio sul Calisio.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/morte-di-john-floriani-il-rocciatore-26enne-precipitato-durante-i-disgaggi-sul-monte-calisio-nessun-responsabile-assolto-anche-il-direttore-tecnico"
+        },
+        {
+          "occhiello": "Energia",
+          "titolo": "Le cooperative elettriche storiche temono la manovra",
+          "testo": "Le storiche cooperative elettriche trentine chiedono di essere escluse da una norma sull'idroelettrico contenuta nella legge di bilancio: a rischio, dicono, c'è la gestione delle loro centrali, con possibili costi per famiglie e imprese delle valli.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/lo-stato-mette-le-mani-sullenergia-delle-cooperative-elettriche-trentine-a-rischio-gestione-centrali-a-pagare-sarebbero-le-famiglie-e-le-imprese-delle-nostre-valli"
+        },
+        {
+          "occhiello": "Vigolana",
+          "titolo": "Il rifugio Casarota cerca un nuovo gestore",
+          "testo": "Il rifugio Casarota «Livio Ciola», a 1572 metri sulla Vigolana, punto d'appoggio per tanti itinerari, cerca chi lo gestirà a partire da maggio 2027.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/montagna/2026/al-rifugio-alpino-casarota-livio-ciola-si-cerca-un-nuovo-gestore-a-quota-1572-metri-e-un-punto-dappoggio-per-tutti-gli-itinerari-sulla-vigolana"
+        },
+        {
+          "occhiello": "Clima",
+          "titolo": "Vigneti trentini nel 2050 come la Corsica di oggi",
+          "testo": "Un'analisi con proiezioni al 2050 prevede che i vigneti del Trentino avranno un clima simile a quello attuale della Corsica: il cambiamento si vede già nei calendari della vendemmia.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/ambiente/2026/nel-2050-nei-vigneti-del-trentino-caldo-come-oggi-in-corsica-lanalisi-nel-mondo-del-vino-il-cambiamento-climatico-si-vede-gia-nei-calendari-della-vendemmia"
+        },
+        {
+          "occhiello": "Meteo",
+          "titolo": "Pioggia e neve in quota, ma il brindisi sarà asciutto",
+          "testo": "Per l'ultimo giorno dell'anno sono attese pioggia e neve oltre i 1300-1400 metri nel Trentino centro-meridionale, con 10-25 centimetri sopra i 1500. Nel pomeriggio i fenomeni si attenuano e per mezzanotte sono previste schiarite.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/cronaca/pioggia-e-neve-in-quota-nellultimo-giorno-dellanno-il-tempo-migliora-prima-del-brindisi-vc4eljdy"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Ucraina e Russia si scambiano 700 prigionieri",
+          "testo": "Kiev e Mosca hanno liberato 350 prigionieri di guerra ciascuna, e un nuovo scambio è atteso a gennaio. Intanto a Zaporizhzhia nuovi raid russi hanno causato tre morti e un blackout in città.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/30/ucraina-e-russia-si-scambiano-700-prigionieri-atteso-un-nuovo-rilascio-a-gennaio"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "In Cina ogni robot umanoide avrà la sua carta d'identità",
+          "testo": "Pechino assegna un codice identificativo digitale unico ai robot umanoidi prodotti nel Paese, che li seguirà dalla fabbrica fino al riciclo. L'obiettivo è fissare standard comuni e regolare un settore in rapidissima crescita.",
+          "fonte": "Euronews / South China Morning Post",
+          "url": "https://it.euronews.com/2026/12/30/cina-introduce-id-digitali-per-ogni-robot-mentre-lautomazione-cresce"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "La Costa d'Avorio manda 750 soldati ad Haiti",
+          "testo": "È la prima missione dell'esercito ivoriano fuori dall'Africa: il battaglione si unisce alla forza sostenuta dall'Onu contro le bande armate per affiancare la polizia haitiana. Il primo gruppo è partito da Abidjan il 29 dicembre.",
+          "fonte": "The Defense Post",
+          "url": "https://thedefensepost.com/2026/12/27/ivory-coast-sends-750-troops-to-haiti-in-first-deployment-outside-africa/"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Times Square, pronta la sfera più grande di sempre",
+          "testo": "A New York è tutto pronto per la discesa della sfera di Capodanno: quella per il 2027 è la più grande mai realizzata, con 5.280 cristalli e luci pensati per evocare amore, amicizia e avventura.",
+          "fonte": "ABC7 New York",
+          "url": "https://abc7ny.com/post/times-square-unveils-new-years-eve-ball-2027/20200853/"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Paraguay, il fiume tocca livelli record",
+          "testo": "Il fiume Paraguay ha raggiunto 10,55 metri ad Alberdi, oltre il primato del 1992, e un nuovo massimo anche ad Asunción. Le alluvioni hanno causato 28 morti e più di 51mila sfollati; si valutano evacuazioni obbligatorie.",
+          "fonte": "Latin Times",
+          "url": "https://www.latintimes.com/paraguay-river-flooding-records-alberdi-evacuations-603535"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Sydney, sotto la pioggia per i fuochi più attesi",
+          "testo": "Circa un milione di persone sono attese lungo la baia di Sydney per i fuochi di mezzanotte, con oltre nove tonnellate di fuochi d'artificio sparati da Harbour Bridge e Opera House. Molti si sono messi in fila sotto la pioggia già dal mattino per conquistare un posto.",
+          "fonte": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Bhutan",
+          "titolo": "Il Bhutan ha sconfitto la malaria",
+          "testo": "L'Organizzazione mondiale della sanità ha certificato il Bhutan come Paese libero dalla malaria. Nel 1994, anno del picco, i casi erano quasi 40mila.",
+          "fonte": "Positive News",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        },
+        {
+          "occhiello": "Gentilezza",
+          "titolo": "Ricama cuscini per Mattarella e il Papa, e arrivano i grazie",
+          "testo": "Un'anziana con disabilità ha ricamato a mano dei cuscini per il presidente della Repubblica e per il Papa, ricevendo in cambio i loro ringraziamenti.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/anziana-disabile-ricama-cuscini-per-mattarella-e-il-papa-arrivano-i-ringraziamenti_ebd427fd-5352-4568-b198-b72491ce092c.html"
+        },
+        {
+          "occhiello": "Los Angeles",
+          "titolo": "Il primo coyote attraversa il ponte per animali",
+          "testo": "Un coyote è stato il primo animale a percorrere tutto il Wallis Annenberg Wildlife Crossing, il grande ponte verde costruito sopra un'autostrada di Los Angeles per far passare la fauna selvatica.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026"
+        },
+        {
+          "occhiello": "Mondo",
+          "titolo": "Quasi nove persone su dieci sanno leggere",
+          "testo": "Nel 1820 sapeva leggere circa un adulto su dieci, oggi quasi nove su dieci: le persone alfabetizzate nel mondo sono più di 5 miliardi.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Idratazione",
+          "titolo": "Due litri d'acqua al giorno? Non per tutti",
+          "testo": "La classica regola dei due litri al giorno non vale per tutti: secondo la scienza il fabbisogno dipende dal corpo, dall'attività e dal clima, e una parte dell'acqua arriva anche dal cibo. Anche il tè conta, buona notizia per chi ne beve tante tazze.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/two-litre-a-day-water-rule-not-for-everyone-as-science-reveals-real-body-needs"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Vaccino a mRNA promettente contro un tumore alla vescica",
+          "testo": "Risultati preliminari mostrano che un vaccino a mRNA è efficace contro una forma di tumore della vescica, dopo i buoni risultati già ottenuti contro il melanoma.",
+          "fonte": "Good Good Good",
+          "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026"
+        },
+        {
+          "occhiello": "Longevità",
+          "titolo": "Nel Regno Unito aspettativa di vita record",
+          "testo": "Secondo l'istituto statistico britannico, nel triennio 2023-2025 l'aspettativa di vita alla nascita ha toccato i massimi: 83,3 anni per le bambine e 79,4 per i bambini. Restano però forti differenze tra una zona e l'altra del Paese.",
+          "fonte": "Positive News / ONS",
+          "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Gucci",
+          "titolo": "Borsa Marmont, il Codacons si rivolge all'Antitrust",
+          "testo": "Il Codacons ha presentato un esposto all'Antitrust sul prezzo della borsa Marmont di Gucci, salito da circa 1.700 a 2.300 euro. All'origine un video in cui l'amministratrice delegata avrebbe ammesso che il costo della pelle era invece sceso.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Gucci-esposto-codacons-all-antitrust-sul-caso-marmont,1898671.html"
+        },
+        {
+          "occhiello": "Bellezza",
+          "titolo": "Phyto, Lierac e Roger & Gallet cambiano casa",
+          "testo": "Sodalis Group ha firmato l'acquisizione di Laboratoire Native, la società parigina dei marchi Phyto, Lierac e Roger & Gallet: circa 180 milioni di euro di giro d'affari e presenza in oltre 15mila farmacie europee.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Sodalis-group-compra-laboratoire-native-coi-marchi-phyto-lierac-e-roger-gallet,1898343.html"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Italia",
+          "titolo": "Fitarco, voto 8 al 2026 e rotta su Los Angeles",
+          "testo": "Il presidente federale Vittorio Polidori promuove la stagione, ricordando le medaglie ai Mondiali di tiro di campagna. Per il 2027 la priorità è la qualificazione olimpica e paralimpica: le risorse per il compound, che debutterà ai Giochi del 2028, crescono del 50%. La federazione chiude l'anno con circa 29mila tesserati, record storico.",
+          "fonte": "Il Quotidiano del Sud",
+          "url": "https://www.quotidianodelsud.it/2026/12/30/fitarco-polidori-promuove-il-2026-e-lancia-la-volata-olimpica-piu-risorse-al-compound"
+        },
+        {
+          "occhiello": "Olimpiadi",
+          "titolo": "L'arco verso Brisbane 2032 e i Giochi del Commonwealth",
+          "testo": "Il board del Cio ha raccomandato il tiro con l'arco per Brisbane 2032 (decisione finale ad aprile), mentre è confermato ai Giochi del Commonwealth 2030 in India, dove torna per la prima volta dal 2010.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202758/our-place-olympic-movement-and-how-we-govern-ourselves-letter-world-archery-president"
+        },
+        {
+          "occhiello": "Regole",
+          "titolo": "Dal 1° gennaio nuove norme antidoping e scorecard digitali",
+          "testo": "World Archery ha approvato le regole antidoping 2027 e quelle sulla classificazione para-arco, in vigore da domani, oltre a una prova di 12 mesi per i cartellini segnapunti elettronici con firma digitale.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202756/executive-board-approves-anti-doping-rules-2027-classification-rules-and-new-accounting"
+        }
+      ]
+    }
+  ],
+  "divano": "Ultimo giorno del 2026: niente bilanci, solo una tazza di tè fumante, fette biscottate con la Nutella e il divano che ti aspetta per il conto alla rovescia. Se il corriere suona anche oggi, è l'anno che se ne va con un ultimo pacco. Buon anno nuovo, Elena!"
+}

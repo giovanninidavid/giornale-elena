@@ -1,6 +1,11 @@
 {
   "edizioni": [
     {
+      "data": "2026-12-31",
+      "numero": 12,
+      "giorno": "Giovedì 31 dicembre 2026"
+    },
+    {
       "data": "2026-12-30",
       "numero": 11,
       "giorno": "Mercoledì 30 dicembre 2026"
