@@ -1,0 +1,269 @@
+{
+  "data": "2027-01-01",
+  "numero": 13,
+  "giorno": "Venerdì 1 gennaio 2027",
+  "frase": "Buon 2027, Elena! Il primo numero dell'anno si legge con calma: il divano è già caldo, il tè pure, e i biscotti sono avanzati dal cenone.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": {
+      "giorno": "Venerdì 1",
+      "icona": "🌨️",
+      "cielo": "Neve debole",
+      "min": 0,
+      "max": 2,
+      "note": "Giornata fredda intorno allo zero; le previsioni provinciali danno qualche schiarita di giorno e nuove nevicate in serata sopra i 700 metri circa."
+    },
+    "domani": {
+      "giorno": "Sabato 2",
+      "icona": "🌨️",
+      "cielo": "Neve debole",
+      "min": -3,
+      "max": 5,
+      "note": "Gelo al mattino e ancora qualche fiocco; domenica 3 cielo sereno ma molto freddo, fino a -5 °C."
+    },
+    "consiglio": "Primo giorno dell'anno da scarponcini e sciarpa: se devi uscire per gli auguri, occhio al ghiaccio sui marciapiedi. Altrimenti, coperta, tè e divano sono la scelta più saggia.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia",
+      "titolo": "Cronaca italiana",
+      "icona": "🇮🇹",
+      "articoli": [
+        {
+          "occhiello": "Quirinale",
+          "titolo": "Mattarella a fine anno: no all'odio e alla legge del più forte",
+          "testo": "Nel tradizionale messaggio di fine anno il presidente della Repubblica ha messo in guardia dal ritorno delle politiche di potenza e da un nuovo colonialismo, osservando che «la prepotenza della forza sembra prevalente». Ha criticato la concentrazione del potere tecnologico e chiesto responsabilità a chi sviluppa l'intelligenza artificiale. Poi l'appello ai giovani, il pensiero alle famiglie in difficoltà economica e alle vittime di Crans-Montana, con l'invito a rispondere alla violenza con la solidarietà.",
+          "fonte": "Euronews",
+          "url": "https://it.euronews.com/2026/12/31/discorso-di-fine-anno-del-presidente-mattarella-un-monito-contro-guerre-nuovo-colonialismo"
+        },
+        {
+          "occhiello": "Crans-Montana",
+          "titolo": "Un anno dal rogo del Constellation, oggi la commemorazione",
+          "testo": "Sopravvissuti e famiglie delle vittime si preparano al primo anniversario dell'incendio del bar di Crans-Montana, che la notte di Capodanno di un anno fa uccise 41 persone, tra cui diversi giovani italiani. Stamattina il Canton Vallese ricorda le vittime con una cerimonia ufficiale.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/survivors-and-bereaved-brace-for-first-anniversary-of-swiss-bar-fire-that-killed-41"
+        },
+        {
+          "occhiello": "Sicurezza",
+          "titolo": "Più militari nelle stazioni: il piano del Viminale",
+          "testo": "Il ministero dell'Interno prevede di impiegare 800 militari negli snodi ferroviari, con almeno 25 in ogni capoluogo di provincia: un aumento del 45%.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/piano-del-viminale-su-impiego-piu-militari-800-nelle-stazioni_d74a9718-1b93-45f7-bc15-ca5c5eacdeca.html"
+        },
+        {
+          "occhiello": "Roma",
+          "titolo": "Voragine di 15 metri al Tuscolano, evacuata una palazzina",
+          "testo": "La rottura di una tubatura dell'acqua ha aperto una voragine di 15 metri in una strada del quartiere Tuscolano. Una palazzina è stata evacuata per precauzione e il traffico è stato bloccato.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/voragine-di-15-metri-in-strada-a-roma-evacuata-una-palazzina_3cb84f67-9e94-4442-84ff-7787ce3a0914.html"
+        },
+        {
+          "occhiello": "Giustizia",
+          "titolo": "Abu Omar fermato in Egitto, ma la pena è prescritta",
+          "testo": "L'ex imam di Milano è stato fermato in Egitto per una condanna del 2015 per terrorismo internazionale. Poco dopo i pubblici ministeri hanno revocato il provvedimento, perché la pena risulta prescritta.",
+          "fonte": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/abu-omar-arresto-lampo-in-egitto-ma-la-pena-e-prescritta_780bee56-6768-4009-860c-d77a7000d6f4.html"
+        }
+      ]
+    },
+    {
+      "id": "trentino",
+      "titolo": "Trento e Alta Valsugana",
+      "icona": "🏔️",
+      "articoli": [
+        {
+          "occhiello": "Levico Terme",
+          "titolo": "Bimbo di tre anni solo in strada, lo salva la polizia locale",
+          "testo": "Giovedì mattina gli agenti della polizia locale hanno trovato un bambino di tre anni da solo in una via di Levico: si era allontanato da casa in pigiama e con le scarpe del papà, bagnato e infreddolito. Lo hanno avvolto in una giacca di servizio e, dopo aver rintracciato i genitori, lo hanno riportato a casa.",
+          "fonte": "l'Adige",
+          "url": "https://www.ladige.it/territori/valsugana-primiero/levico-bimbo-di-tre-anni-si-allontana-da-casa-e-finisce-in-strada-salvato-dalla-polizia-locale-oqvwz8m7"
+        },
+        {
+          "occhiello": "Strade",
+          "titolo": "Neve sull'ultimo giorno dell'anno, altra in arrivo stasera",
+          "testo": "Il 31 dicembre la neve è scesa dai 1000-1300 metri (già dai 600-700 in Val di Sole) e i mezzi del Servizio gestione strade hanno lavorato per tenere pulita la viabilità. Per oggi è attesa una giornata più luminosa, ma in serata tornano le nevicate sopra i 700 metri circa, con 5-15 centimetri.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/capodanno-al-sole-poi-tornera-la-neve-anche-a-bassa-quota-la-situazione-su-tutte-le-strade-della-provincia"
+        },
+        {
+          "occhiello": "Trento",
+          "titolo": "Capodanno in piazza Duomo: vetro e petardi vietati, massimo 5mila persone",
+          "testo": "L'ordinanza del sindaco Franco Ianeselli ha vietato vetro, lattine e petardi in piazza Duomo e nelle vie vicine dalle 18 di ieri alle 6 di stamattina, con accesso limitato a 5mila persone. Chi non rispetta le regole rischia multe da 89 a 534 euro.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/cronaca/2026/capodanno-a-trento-scatta-lordinanza-vietati-bicchieri-in-vetro-lattine-e-petardi-in-piazza-duomo-laccesso-consentito-ad-un-massimo-di-5mila-persone"
+        },
+        {
+          "occhiello": "Turismo",
+          "titolo": "Feste sulla neve, la stagione trentina parte bene",
+          "testo": "Dopo il ponte dell'Immacolata e le nevicate, gli operatori turistici trentini segnalano buoni numeri per Natale e soprattutto per Capodanno. Campiglio registra molti ospiti stranieri, la Val di Sole un'occupazione in linea con l'anno scorso e redditività in crescita.",
+          "fonte": "il Dolomiti",
+          "url": "https://www.ildolomiti.it/montagna/2026/turismo-trentino-natale-capodanno-stagione-invernale"
+        }
+      ]
+    },
+    {
+      "id": "mondo",
+      "titolo": "Dal mondo",
+      "icona": "🌍",
+      "articoli": [
+        {
+          "occhiello": "Europa",
+          "titolo": "Ucraina e Russia, nuovo scambio di prigionieri e tregua che regge",
+          "testo": "Kiev e Mosca si sono scambiate altri 350 prigionieri di guerra ciascuna, mentre la tregua di Capodanno sembra per ora tenere.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/ukraine-and-russia-swap-350-pows-each-in-latest-exchange-as-new-year-truce-appears-to-hold"
+        },
+        {
+          "occhiello": "Asia",
+          "titolo": "Hong Kong accoglie il 2027 con i fuochi più grandi della sua storia",
+          "testo": "Oltre 400mila persone hanno seguito dalle due sponde del Victoria Harbour lo spettacolo pirotecnico più grande mai organizzato in città, con più di 50mila fuochi.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history"
+        },
+        {
+          "occhiello": "Africa",
+          "titolo": "Zimbabwe, da oggi stop all'export di litio non lavorato",
+          "testo": "Scatta oggi il divieto di esportare concentrato di litio non lavorato: il governo vuole che il minerale venga trasformato nel Paese. I produttori, tra cui aziende cinesi, avevano chiesto un rinvio di nove mesi perché i loro impianti non sono ancora pronti.",
+          "fonte": "The Rio Times",
+          "url": "https://www.riotimesonline.com/zimbabwe-lithium-export-ban-2027-processing/"
+        },
+        {
+          "occhiello": "Nord America",
+          "titolo": "Stati Uniti, dazio del 15% sul rame: prezzi alle stelle",
+          "testo": "L'annuncio di un dazio del 15% sulle importazioni di rame raffinato negli Stati Uniti a partire dal 2027 ha fatto salire con forza i prezzi del metallo in tutto il mondo, alimentando i timori di carenze.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh"
+        },
+        {
+          "occhiello": "Sud America",
+          "titolo": "Brasile, Capodanno rovente e salario minimo più alto",
+          "testo": "L'istituto meteorologico brasiliano ha diramato un'allerta rossa per il caldo in dieci Stati e a Brasília, con temperature di 5 gradi sopra la media. Da oggi il salario minimo sale a 1.743 reais.",
+          "fonte": "The Rio Times",
+          "url": "https://www.riotimesonline.com/latam-expat-nomad-daily-guide-for-thursday-december-31-2026/"
+        },
+        {
+          "occhiello": "Oceania",
+          "titolo": "Sydney, fuochi da record sull'Harbour Bridge",
+          "testo": "Milioni di persone hanno assistito allo spettacolo di mezzanotte sul porto di Sydney, presentato come il più grande di sempre, dopo una giornata passata in fila sotto la pioggia.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/sydney-rings-in-2027-with-record-breaking-harbour-bridge-fireworks-show"
+        }
+      ]
+    },
+    {
+      "id": "buone",
+      "titolo": "Buone notizie",
+      "icona": "🌱",
+      "articoli": [
+        {
+          "occhiello": "Portogallo",
+          "titolo": "Vuoto a rendere, riciclo su del 56%",
+          "testo": "Il sistema di restituzione delle bottiglie adottato in Portogallo ha fatto crescere il riciclo del 56% e ha fatto risparmiare al Paese circa 14 milioni di euro.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/portugals-bottle-return-scheme-has-boosted-recycling-by-56-and-saved-the-country-14m"
+        },
+        {
+          "occhiello": "New Orleans",
+          "titolo": "Il desiderio di Walker diventa una sala giochi in ospedale",
+          "testo": "Walker Beery voleva che i bambini ricoverati avessero un posto dove giocare. Cinque anni dopo la sua morte, la famiglia ha visto aprire il «Walker's Imaginarium» all'ospedale pediatrico Manning Family Children's.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        },
+        {
+          "occhiello": "Texas",
+          "titolo": "I vicini asfaltano la strada per la mamma in carrozzina",
+          "testo": "Danielle Tyler non riusciva a raggiungere in sicurezza la fermata dello scuolabus dei figli con la sua carrozzina elettrica, per colpa di buche e crepe. Due vicini hanno speso circa 20mila dollari per far asfaltare la strada.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        },
+        {
+          "occhiello": "Cascate del Niagara",
+          "titolo": "La vecchia centrale elettrica rinasce come museo e hotel",
+          "testo": "Sono partiti i lavori per trasformare l'ex Toronto Power Generating Station, sopra le cascate canadesi, in hotel, museo e galleria d'arte, con terrazze panoramiche aperte gratis al pubblico.",
+          "fonte": "Global Positive News Network",
+          "url": "https://www.globalpositivenewsnetwork.com/good-news-this-week-december-27th-2026/"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "titolo": "Salute e benessere",
+      "icona": "💚",
+      "articoli": [
+        {
+          "occhiello": "Virus",
+          "titolo": "In Italia la variante Covid «Perijove» supera l'influenza",
+          "testo": "Secondo i dati sanitari italiani, i casi della variante Perijove sono più numerosi di quelli dell'influenza stagionale. Con le feste e gli incontri in famiglia valgono le solite attenzioni: lavarsi spesso le mani, arieggiare le stanze e restare a casa se si hanno sintomi.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/italys-perijove-covid-variant-more-frequent-than-seasonal-flu-data-show"
+        },
+        {
+          "occhiello": "Ricerca",
+          "titolo": "Cellule tumorali più rigide, difese immunitarie più efficaci",
+          "testo": "Studi sui topi indicano che irrigidire le cellule tumorali agendo sui canali del potassio aiuta il sistema immunitario a frenare la diffusione del tumore. Sono risultati di laboratorio, ancora lontani da una cura, ma aprono una strada nuova.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/study-stiffening-cancer-cells-via-potassium-channels-helps-immune-system-curb-tumour-sprea"
+        },
+        {
+          "occhiello": "Benessere",
+          "titolo": "Helsinki è la città meno stressante dove vivere",
+          "testo": "Una classifica sulle città europee meno stressanti mette al primo posto Helsinki, anche a livello mondiale. Il segreto? Verde, servizi e ritmi più lenti: in piccolo, un po' come il divano di casa.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/thinking-of-moving-abroad-in-2027-these-are-europes-least-stressful-cities-to-live-in"
+        }
+      ]
+    },
+    {
+      "id": "moda",
+      "titolo": "Moda",
+      "icona": "👗",
+      "articoli": [
+        {
+          "occhiello": "Isabel Marant",
+          "titolo": "Kim Bekker lascia, la fondatrice riprende la guida creativa",
+          "testo": "La designer olandese, per cinque anni braccio destro di Isabel Marant, lascia la direzione artistica della maison parigina. La fondatrice torna a guidare da sola le collezioni.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Kim-bekker-lascia-la-direzione-artistica-di-isabel-marant,1898668.html"
+        },
+        {
+          "occhiello": "Lusso italiano",
+          "titolo": "Gucci, Armani e Valentino perdono valore, altri tengono",
+          "testo": "Tra il 2023 e il 2026 le valutazioni di alcune grandi maison sono scese, per la crisi dei consumi in Cina e multipli più bassi. Il made in Italy nel complesso però resiste, sostenuto da Prada, OTB, Zegna, Cucinelli e Max Mara.",
+          "fonte": "FashionNetwork",
+          "url": "https://it.fashionnetwork.com/news/Lusso-italiano-in-3-anni-giu-le-valutazioni-di-gucci-armani-e-valentino-ma-altri-big-tengono,1898118.html"
+        },
+        {
+          "occhiello": "Addii",
+          "titolo": "Morto Gene Yoon, l'uomo che rese globale Fila",
+          "testo": "È morto a Seul a 81 anni l'imprenditore sudcoreano Gene Yoon, che portò nel mondo il marchio sportivo nato in Italia.",
+          "fonte": "Euronews",
+          "url": "https://www.euronews.com/2026/12/31/fila-entrepreneur-gene-yoon-who-made-the-brand-global-dies-in-seoul"
+        }
+      ]
+    },
+    {
+      "id": "arco",
+      "titolo": "Sport · Tiro con l'arco",
+      "icona": "🏹",
+      "articoli": [
+        {
+          "occhiello": "Regole",
+          "titolo": "Da oggi in vigore il nuovo Codice antidoping",
+          "testo": "Con il nuovo anno entra in vigore l'aggiornamento del Codice mondiale antidoping, che vale anche per gli arcieri. Per il para-arco arrivano il nuovo codice antidoping del Comitato paralimpico e le regole di qualificazione per Los Angeles 2028.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202754/world-archery-newsletter-december-2026"
+        },
+        {
+          "occhiello": "Grandi eventi",
+          "titolo": "Arco verso Brisbane 2032 e Amdavad 2030",
+          "testo": "Il tiro con l'arco è stato raccomandato per il programma olimpico di Brisbane 2032 ed è confermato ai Giochi del Commonwealth di Amdavad 2030, in India.",
+          "fonte": "World Archery",
+          "url": "https://www.worldarchery.sport/news/202754/world-archery-newsletter-december-2026"
+        }
+      ]
+    }
+  ],
+  "divano": "Primo giorno dell'anno: nessun buon proposito obbligatorio, solo una tazza di tè, due fette biscottate con la Nutella e il divano che ti conosce meglio di chiunque. Fuori magari nevica, dentro si sta benissimo. Buon 2027, Elena!"
+}
