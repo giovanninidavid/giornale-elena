@@ -1,6 +1,11 @@
 {
   "edizioni": [
     {
+      "data": "2027-01-02",
+      "numero": 14,
+      "giorno": "Sabato 2 gennaio 2027"
+    },
+    {
       "data": "2027-01-01",
       "numero": 13,
       "giorno": "Venerdì 1 gennaio 2027"

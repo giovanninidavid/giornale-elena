@@ -1,0 +1,77 @@
+{
+  "data": "2027-01-02",
+  "numero": 14,
+  "giorno": "Sabato 2 gennaio 2027",
+  "frase": "Buongiorno Elena! Secondo giorno dell'anno: i buoni propositi possono aspettare, il tè con i biscotti no.",
+  "meteo": {
+    "localita": "Baselga di Piné",
+    "oggi": { "giorno": "Sabato 2", "icona": "🌥️", "cielo": "In gran parte nuvoloso, asciutto", "min": 1, "max": 4, "note": "Vento da est-sud-est al mattino, poi da nord-est con raffiche fino a 30 km/h in serata." },
+    "domani": { "giorno": "Domenica 3", "icona": "🌬️", "cielo": "Nuvoloso e freddo", "min": -2, "max": 1, "note": "meteo.it segnala allerta per vento forte." },
+    "consiglio": "Giornata grigia ma asciutta: sciarpa per la passeggiata, poi di corsa sul divano. Domani tira vento, meglio restare al calduccio con una tazza di tè.",
+    "fonte": "meteo.it",
+    "url": "https://www.meteo.it/meteo/baselga-di-pine-oggi-22009"
+  },
+  "sezioni": [
+    {
+      "id": "italia", "titolo": "Cronaca italiana", "icona": "🇮🇹",
+      "articoli": [
+        { "occhiello": "Crans-Montana, un anno dopo", "titolo": "L'ambasciatore italiano: «Speriamo in una sentenza entro il 2028»", "testo": "Nel primo anniversario del rogo del bar Constellation, che fece 41 vittime e 115 feriti, si sono tenute una veglia notturna e una cerimonia a Grône con circa 700 persone. L'ambasciatore italiano a Berna Luca Sabbatucci spera in una sentenza penale nel 2028 e attende a fine gennaio una perizia dell'istituto forense di Zurigo. A Milano, in piazza Duomo, sono stati letti i 41 nomi.", "fonte": "ANSA", "url": "https://ansa.it/sito/notizie/cronaca/2027/01/01/sentenza-entro-il-2028-lindagine-su-crans-e-a-meta-strada_c697ece4-4376-43cc-89d5-dc599ff7a21f.html" },
+        { "occhiello": "Catania", "titolo": "Spara contro un ristorante etnico, tre feriti", "testo": "Nella notte di Capodanno un uomo di 65 anni ha sparato dalla sua abitazione contro un ristorante del centro gestito da senegalesi, ferendo tre persone; secondo le prime informazioni nessuna è in pericolo di vita. Dopo ore di trattativa i carabinieri sono entrati in casa e lo hanno trovato morto.", "fonte": "Grandangolo Agrigento", "url": "https://www.grandangoloagrigento.it/ultime-notizie/follia-a-capodanno-65enne-spara-contro-ristorante-etnico-e-ferisce-tre-stranieri" },
+        { "occhiello": "Dal 4 gennaio", "titolo": "Caregiver familiari, al via le domande all'INPS", "testo": "Da lunedì chi assiste un familiare con disabilità grave o non autosufficiente potrà chiedere il riconoscimento sulla piattaforma INPS: non è un click day. La domanda la presenta la persona assistita, che può indicare fino a tre caregiver. Il contributo, fino a 1.200 euro a trimestre, è riservato al caregiver prevalente con ISEE fino a 25.000 euro e redditi da lavoro molto bassi.", "fonte": "ANSA", "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_7bf08f9e-d3ef-450f-bd35-bf744c857078.html" },
+        { "occhiello": "Legge di bilancio", "titolo": "Sigarette, doppio aumento delle accise nel 2027", "testo": "Dal 1° gennaio l'accisa fissa sulle sigarette è salita di circa 7 centesimi a pacchetto, e dal 1° luglio arriverà un secondo ritocco di circa 6 centesimi. A luglio aumentano anche le tasse su sigaretti, tabacco trinciato, tabacco riscaldato e liquidi per sigarette elettroniche. I prezzi finali li decidono i produttori.", "fonte": "ANSA", "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/01/rincari-in-vista-per-le-sigarette-nel-2027-doppio-rialzo-delle-accise_8ada993e-378d-4b63-9b2c-45e7f12759da.html" }
+      ]
+    },
+    {
+      "id": "trentino", "titolo": "Trento e Alta Valsugana", "icona": "🏔️",
+      "articoli": [
+        { "occhiello": "Trentino", "titolo": "Nel 2026 più nascite: +6,3%", "testo": "Lo scorso anno negli ospedali trentini sono nati 3.794 bambini, 226 in più del 2025. Crescono tutti i punti nascita: Trento passa a 2.477 nati, Rovereto a 912, Cles a 212 e Cavalese a 193, il balzo più forte.", "fonte": "il Dolomiti", "url": "https://www.ildolomiti.it/politica/2027/nascite-trentino-aumento-dati-ospedali" },
+        { "occhiello": "Santa Chiara", "titolo": "Massimo è il primo nato del 2027", "testo": "Il primo bimbo trentino dell'anno è nato all'1.10 di Capodanno all'ospedale Santa Chiara di Trento e pesava quasi 4 chili. L'ultima del 2026 è Olivia, nata a Cles quattordici minuti prima della mezzanotte.", "fonte": "il Dolomiti", "url": "https://www.ildolomiti.it/cronaca/2027/massimo-e-il-primo-nato-del-2027-in-trentino-la-piccola-olivia-ha-salutato-il-2026-e-nata-un-quarto-dora-prima-della-mezzanotte" },
+        { "occhiello": "Accoglienza", "titolo": "Caritas e Punto d'Incontro lasciano il tavolo con la Provincia", "testo": "Le due realtà hanno sospeso la partecipazione alla progettazione del nuovo sistema di accoglienza per migranti, contestando il dimezzamento dei posti da 730 a 365. L'attesa media per entrare nelle strutture è già di circa 15 mesi. La Provincia ha annunciato l'acquisto dell'area di San Nicolò per un centro di accoglienza straordinaria.", "fonte": "il Dolomiti", "url": "https://www.ildolomiti.it/politica/2027/accoglienza-migranti-trento-caritas-provincia-protesta" },
+        { "occhiello": "Meteo", "titolo": "Torna la neve, da 600-700 metri", "testo": "Tra la sera di Capodanno e la notte sono tornate precipitazioni diffuse, con neve dai 600-700 metri e 10-15 centimetri oltre i mille. Oggi tempo in gran parte asciutto; dall'Epifania si attendono giorni secchi e temperature sotto la media.", "fonte": "il Dolomiti", "url": "https://www.ildolomiti.it/cronaca/2027/meteo-trentino-neve-previsioni-maltempo" },
+        { "occhiello": "Pergine", "titolo": "La Panarotta finisce sul Financial Times", "testo": "Il quotidiano britannico ha scelto la stazione della Valsugana come esempio delle piccole località sciistiche italiane in bilico tra clima, costi e valore per la comunità. Gli impianti erano ripartiti nel dicembre 2025 dopo tre stagioni ferme; i gestori puntano anche su attività estive e scialpinismo.", "fonte": "l'Adige", "url": "https://www.ladige.it/territori/pergine/la-panarotta-sul-financial-times-vale-la-pena-salvare-le-piccole-stazioni-sciistiche-p603em4n" }
+      ]
+    },
+    {
+      "id": "mondo", "titolo": "Dal mondo", "icona": "🌍",
+      "articoli": [
+        { "occhiello": "Europa", "titolo": "Grecia, da Capodanno niente social sotto i 15 anni", "testo": "È il primo Paese dell'Unione europea con un divieto nazionale di questo tipo. Sono le piattaforme a dover verificare l'età degli utenti, anche tramite l'app pubblica Kids Wallet; chi non rispetta la legge rischia multe fino al 6% del fatturato mondiale.", "fonte": "Arab News", "url": "https://www.arabnews.com/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day-3018336" },
+        { "occhiello": "Asia", "titolo": "Iran, Stati Uniti e Israele tornano ad attaccare", "testo": "Secondo il sito Axios, che cita funzionari dei due Paesi, nella notte forze statunitensi e israeliane hanno colpito diversi obiettivi in Iran. Sarebbe la ripresa di operazioni su larga scala dopo mesi di pressioni economiche e diplomazia senza risultati. Al momento non ci sono reazioni ufficiali iraniane.", "fonte": "ANSA", "url": "https://www.ansa.it/sito/notizie/topnews/2027/01/02/axios-usa-e-israele-hanno-lanciato-attacco-a-iran_05e171f2-cdda-4a82-8b81-207db5f79961.html" },
+        { "occhiello": "Africa", "titolo": "Congo, nuova tregua umanitaria già messa alla prova", "testo": "Dal 31 dicembre è in vigore una pausa di un mese, rinnovabile, tra il governo e i ribelli dell'FRN nell'est del Paese. Dopo un giorno i ribelli accusano l'esercito di attacchi nel Sud Kivu, accuse non verificate; a Uvira i combattimenti risultano fermi. Stati Uniti, Qatar, Togo e Svizzera aiutano a sorvegliare la tregua.", "fonte": "Africanews", "url": "https://www.africanews.com/2027/01/01/new-humanitarian-pause-in-dr-congo-already-undermined-by-accusations/" },
+        { "occhiello": "Nord America", "titolo": "Le compagnie aeree Usa contro il dazio sui jet brasiliani", "testo": "Le aerolinee statunitensi chiedono di rinunciare al dazio del 10% proposto sugli aerei Embraer: secondo American Airlines le costerebbe oltre 120 milioni di dollari. L'udienza negli Stati Uniti è fissata per il 14 gennaio.", "fonte": "The Rio Times", "url": "https://www.riotimesonline.com/the-big-read-brazil-1-january-2027/" },
+        { "occhiello": "Sud America", "titolo": "Brasile, allerta rossa per il caldo", "testo": "Mentre da noi si parla di neve, in Brasile l'estate picchia forte: l'allerta rossa per il caldo resta in vigore fino a oggi, 2 gennaio.", "fonte": "The Rio Times", "url": "https://www.riotimesonline.com/brazil-red-heat-alert-runs-to-2-january-2027/" },
+        { "occhiello": "Oceania", "titolo": "Australian Open, Alcaraz: «Mi sento pronto»", "testo": "Il campione in carica ha minimizzato i timori per un problema al ginocchio destro. Passa le feste a casa in Spagna e prima del torneo giocherà solo tre esibizioni alla Rod Laver Arena di Melbourne, dal 12 al 14 gennaio.", "fonte": "ABC News", "url": "https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050" }
+      ]
+    },
+    {
+      "id": "buone", "titolo": "Buone notizie", "icona": "🌱",
+      "articoli": [
+        { "occhiello": "Natura", "titolo": "La lince iberica è tornata: oltre 2.600 esemplari", "testo": "La popolazione di questo felino, un tempo a un passo dall'estinzione, ha raggiunto 2.663 animali ed è triplicata dal 2019.", "fonte": "INK", "url": "https://ink.com/en/articles/694808/and-yet-world-getting-better-40-good-news-stories-welcome-2027" },
+        { "occhiello": "Diritti", "titolo": "Il Libano abolisce la pena di morte", "testo": "È il primo Paese del Medio Oriente a farlo, e la decisione ha risparmiato subito 85 persone che erano nel braccio della morte.", "fonte": "INK", "url": "https://ink.com/en/articles/694808/and-yet-world-getting-better-40-good-news-stories-welcome-2027" },
+        { "occhiello": "Infanzia", "titolo": "Dimezzata la mortalità dei bambini", "testo": "Secondo l'UNICEF, oggi la probabilità che un bambino muoia prima dei cinque anni è circa la metà rispetto all'inizio del millennio. In India, intanto, le donne sposate prima dei 18 anni sono scese dal 47% del 2006 al 20%.", "fonte": "INK", "url": "https://ink.com/en/articles/694808/and-yet-world-getting-better-40-good-news-stories-welcome-2027" }
+      ]
+    },
+    {
+      "id": "salute", "titolo": "Salute e benessere", "icona": "💚",
+      "articoli": [
+        { "occhiello": "Regno Unito", "titolo": "Una generazione senza sigarette", "testo": "Dal 1° gennaio chi è nato dal 2009 in poi non potrà mai comprare tabacco nel Regno Unito, nemmeno da adulto. Il divieto riguarda la vendita, non il fumo, e non comprende le sigarette elettroniche; chi compra tabacco per conto di un ragazzo rischia fino a 2.500 sterline di multa.", "fonte": "PinkNews", "url": "https://www.thepinknews.com/2026/12/28/smoking-ban-uk-january-2027/" },
+        { "occhiello": "Prevenzione", "titolo": "Vaccino HPV: zero morti di tumore al collo dell'utero tra le ventenni inglesi", "testo": "In Inghilterra, tra il 2020 e il 2024, non si è registrato nessun decesso per tumore della cervice tra le donne di 20-24 anni, un risultato attribuito alla vaccinazione contro il papillomavirus. Un buon promemoria per chiedere al medico dei vaccini e degli screening.", "fonte": "INK", "url": "https://ink.com/en/articles/694808/and-yet-world-getting-better-40-good-news-stories-welcome-2027" },
+        { "occhiello": "Chi si prende cura", "titolo": "Caregiver: anche tempo e lavoro più flessibili", "testo": "Oltre al contributo economico, chi viene riconosciuto caregiver prevalente e lavora come dipendente potrà chiedere orari diversi, smart working se compatibile e priorità nel passaggio al part-time. Prendersi cura degli altri è più facile se si ha un po' di respiro anche per sé.", "fonte": "ANSA", "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2026/12/31/caregiver-familiari-da-lunedi-4-gennaio-al-via-le-domande-di-riconoscimento-allinps_7bf08f9e-d3ef-450f-bd35-bf744c857078.html" }
+      ]
+    },
+    {
+      "id": "moda", "titolo": "Moda", "icona": "👗",
+      "articoli": [
+        { "occhiello": "Saldi", "titolo": "Saldi al via: giro d'affari da 6 miliardi", "testo": "Oggi partono in Valle d'Aosta, martedì 5 gennaio in altre 18 regioni, mentre Trento e Bolzano seguono calendari propri. Confcommercio stima 16,1 milioni di famiglie a caccia di occasioni, con circa 137 euro a testa; l'87% comprerà in negozio e il 51% anche online.", "fonte": "ANSA", "url": "https://www.ansa.it/sito/notizie/economia/2027/01/01/italiani-a-caccia-di-saldi-giro-daffari-da-6-miliardi_bb21a234-afe9-4a6c-a348-1debf521fd0c.html" },
+        { "occhiello": "Milano Moda Uomo", "titolo": "Dal 15 gennaio le sfilate, apre Zegna", "testo": "La settimana della moda maschile di Milano si terrà dal 15 al 19 gennaio con 80 appuntamenti, tra cui 19 sfilate. Ad aprire sarà Zegna al Palazzo del Ghiaccio; in calendario anche Prada, Armani e Woolrich. Sullo sfondo, un 2026 chiuso con fatturato della moda italiana in calo dell'1,8%.", "fonte": "Leonardo.it", "url": "https://leonardo.it/lifestyle/milano-fashion-week-gennaio-2027-zegna/" }
+      ]
+    },
+    {
+      "id": "arco", "titolo": "Sport · Tiro con l'arco", "icona": "🏹",
+      "articoli": [
+        { "occhiello": "Italia", "titolo": "FITARCO, un 2026 da 83 medaglie internazionali", "testo": "L'arco azzurro chiude l'anno con 28 ori, 26 argenti e 29 bronzi in 13 manifestazioni. Tra i protagonisti Michea Godano, oro europeo indoor nel compound, e Mauro Nespoli, argento agli Europei targa; ottimi anche il para-archery e il tiro di campagna, con 7 titoli mondiali.", "fonte": "Annuario Media Sport", "url": "https://www.annuariomediasport.it/il-2026-della-fitarco-con-83-medaglie-internazionali-un-2027-ricco-di-eventi/" },
+        { "occhiello": "Calendario 2027", "titolo": "Si parte da Indianapolis, il clou è il Mondiale di Medellín", "testo": "La stagione si apre con le Indoor World Series a Indianapolis (8-10 gennaio) e Nîmes (14-17 gennaio); i Campionati italiani indoor sono a Roma dal 10 al 14 febbraio. Il grande appuntamento è il Mondiale di Medellín a settembre, con pass per Los Angeles 2028, dove debutterà il compound olimpico.", "fonte": "OA Sport", "url": "https://www.oasport.it/2026/12/calendario-tiro-con-larco-tutti-gli-eventi-del-2027-european-games-e-mondiali-le-prime-tappe-verso-los-angeles/" }
+      ]
+    }
+  ],
+  "divano": "Fuori il cielo è grigio e domani tira vento, ma sul divano il clima è perfetto: coperta, tè fumante e fette biscottate con la Nutella. Se suona il campanello è solo il corriere: il resto del mondo può aspettare. Buon sabato, Elena!"
+}
